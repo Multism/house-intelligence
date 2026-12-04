@@ -11,32 +11,38 @@
     "k": "kick",
     "name": "Kick",
     "p": "x...x...x...x...",
-    "txt": "Kick on 1, 2, 3 and 4. Four to the floor: the 909 kick has a hard attack that cuts through a club system."
+    "txt": "Kick on every beat: four to the floor. The 909 kick has its own Tune, Attack and Decay knobs."
    },
    {
     "k": "clap",
     "name": "Clap",
     "p": "....x.......x...",
-    "txt": "Clap on 2 and 4, the backbeat. The 909 clap is analog: a burst of filtered noise, triggered several times in a row."
+    "txt": "Clap on 2 and 4, the backbeat. On the 909 the clap has a single knob: Level."
    },
    {
     "k": "ch",
     "name": "Closed hat",
     "p": "xx.xxx.xxx.xxx.x",
-    "txt": "Closed hat on the 16ths, with a gap on every 'and'. On the 909 the hats are 6-bit samples, not analog circuits."
+    "txt": "Closed hat on the 16ths, a gap on every 'and'. The 909 hats are 6-bit samples: crisp."
    },
    {
     "k": "oh",
     "name": "Open hat",
     "p": "..x...x...x...x.",
-    "txt": "Open hat on every off-beat, the 'and'. A closed hat chokes it, so the two lines share the bar."
+    "txt": "Open hat on every off-beat, the 'and'. That push is the classic house hat line."
    }
   ],
   "status": "draft",
   "verify": [
-   "Hats et cymbales de la 909 en samples 6 bits, kick/snare/clap analogiques : à confirmer sur le manuel Roland ou une source technique avant publication",
-   "Charleston fermée qui coupe l'ouverte sur la 909 : idem"
-  ]
+   "Charleston fermée qui coupe l'ouverte sur la 909 matérielle : non trouvé dans la fiche technique Roland ni dans l'article Roland sur Hoshiai, retiré du texte (manuel de service 909 à consulter)",
+   "Grosse caisse, caisse claire et clap analogiques : rapporté par Wikipedia (citant Gordon Reid, Sound On Sound, déc. 2004) mais passage non lu en entier, non affiché",
+   "Crash et ride également échantillonnées : rapporté par Wikipedia, l'article Roland ne parle que des charlestons, non affiché"
+  ],
+  "references": [
+   "https://support.roland.com/hc/en-us/articles/201921899-TR-909-Technical-Specifications",
+   "https://articles.roland.com/atsushi-hoshiai-tr-909"
+  ],
+  "checked": "2026-12-04"
  },
  {
   "slug": "tr-808-jack",
@@ -50,7 +56,7 @@
     "k": "kick",
     "name": "Kick",
     "p": "x...x...x...x...",
-    "txt": "Kick on every beat. The 808 kick is a sine wave with a long Decay knob: turn it up and it becomes a boom."
+    "txt": "Kick on every beat. Not a sample: a filter circuit rings, then fades. Long Decay, long boom."
    },
    {
     "k": "clap",
@@ -62,19 +68,26 @@
     "k": "ch",
     "name": "Closed hat",
     "p": "x.x.x.x.x.x.x.x.",
-    "txt": "Closed hat on the 8ths, straight. Thin and metallic: six square-wave oscillators mixed together."
+    "txt": "Closed hat on the 8ths. Thin and metallic: six square-wave oscillators, mixed and filtered."
    },
    {
     "k": "cb",
     "name": "Cowbell",
     "p": "..x....x..x..x..",
-    "txt": "Cowbell on the 'and' of 1, the 'a' of 2, the 'and' of 3 and the 'e' of 4. Two square waves, detuned."
+    "txt": "Cowbell on the 'and' of 1, the 'a' of 2, the 'and' of 3, the 'e' of 4. Two square waves."
    }
   ],
   "status": "draft",
   "verify": [
-   "Kick 808 réglé par Tone/Decay/Level, charlestons à six oscillateurs carrés, cowbell à deux carrés désaccordés : à confirmer sur le manuel de service Roland avant publication"
-  ]
+   "Année : Gordon Reid (Sound On Sound) date le lancement de la 808 en 1980, la fiche technique Roland indique « 1981-1983 » (période de production). On garde 1980, à confirmer par une source d'époque",
+   "Réglages BD (Level, Tone, Decay), charlestons et cymbale à partir de six oscillateurs carrés (trigger de Schmitt), cowbell à deux oscillateurs carrés de fréquences différentes : confirmés (manuel de service Roland du 15/06/1981 et fiche technique Roland). Fréquences exactes du cowbell non relevées, non affichées"
+  ],
+  "references": [
+   "https://www.manualslib.com/manual/1217113/Roland-Tr-808.html",
+   "https://support.roland.com/hc/en-us/articles/201963539-TR-808-Technical-Specifications",
+   "https://www.soundonsound.com/people/history-roland-part-2"
+  ],
+  "checked": "2026-12-04"
  },
  {
   "slug": "tb-303-acid-line",
@@ -112,24 +125,33 @@
      3,
      5
     ],
-    "txt": "One note per step. The 303 stores pitch and rhythm in two separate passes, which makes programming it famously awkward."
+    "txt": "One note per step. On the 303 you write the pitches first, then the timing: two passes."
    },
    {
     "k": "acc",
     "name": "Accent",
     "p": "x.x..xx.x..xx..x",
-    "txt": "Accent: the note is louder and the filter opens wider. This is where the squelch comes from."
+    "txt": "Accent: marked steps hit harder. A dedicated Accent knob sets how strong they are."
    },
    {
     "k": "sld",
     "name": "Slide",
     "p": "..x...x....x..x.",
-    "txt": "Slide: the note glides into the next one and the gate stays open. No retrigger, just a bend."
+    "txt": "Slide: the note slides into the next pitch. Accent and slide keep the line moving."
    }
   ],
   "status": "draft",
   "verify": [
-   "Programmation en deux passes (Pitch mode / Time mode), effet de l'accent sur le volume et le filtre, slide qui garde la porte ouverte : à confirmer sur le manuel Roland avant publication"
-  ]
+   "Année : Gordon Reid (Sound On Sound) indique un lancement en 1981 ; le manuel Roland du TB-03 dit « went on sale in 1982 » ; banc d'essai Electronics & Music Maker en avril 1982. On garde 1981, écart à trancher",
+   "Effet exact de l'accent (volume et ouverture du filtre) et du slide (porte tenue, pas de redéclenchement) : non décrit dans les sources lues (banc d'essai 1982, manuel TB-03, pages lues du manuel de service), retiré du texte",
+   "Programmation en deux passes (Pitch mode puis Time mode, note / tie / rest) : confirmée par le banc d'essai E&MM d'avril 1982 et le mode « TB-303 original » du manuel Roland TB-03"
+  ],
+  "references": [
+   "https://www.muzines.co.uk/articles/roland-tb-303-bass-line/4250",
+   "https://static.roland.com/assets/media/pdf/TB-03_eng03_W.pdf",
+   "https://www.soundonsound.com/people/history-roland-part-2",
+   "https://www.manualslib.com/manual/3378574/Roland-Tb-303.html"
+  ],
+  "checked": "2026-12-04"
  }
 ]

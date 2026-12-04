@@ -53,8 +53,9 @@ Jamais dans le dépôt.
 Vidéos verticales de 23 s environ, avec le son : une machine (TR-909, TR-808, TB-303…), un motif de 16 pas,
 le motif complet puis chaque ligne isolée avec une phrase d'explication. Style sombre « fiche d'archive » (choisi le 28/11/2026).
 
-- Données : `social/reels.json` (textes en anglais, `status`, `verify`). Gabarit : `tools/reel.html`.
+- Données : `social/reels.json` (textes en anglais, `status`, `verify`, `references` = sources lues, `checked` = date de la vérification). Gabarit : `tools/reel.html`.
 - Rendu : `node tools/reels.mjs [slug] [--stills]` → `social/reels/<slug>.mp4` (non versionné). Nécessite Playwright et ffmpeg.
 - Le son est une émulation (moteur Pulse du site), l'écran le dit. Les textes décrivent le fonctionnement des machines ;
   aucune attribution machine → disque sans source. Les points de `verify` sont levés avant toute publication.
+- Une phrase tient en trois lignes (environ 90 caractères), sinon elle déborde du cadre.
 - Pas encore de publication automatique : ce format vient en plus de la file, après validation.
