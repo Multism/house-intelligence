@@ -140,9 +140,12 @@
         "#clubculture",
         "#chicago"
       ],
-      "status": "approved",
+      "status": "published",
       "not_before": "2026-12-04",
-      "approved_note": "lot 1 validé par Vovotte le 27/11/2026"
+      "approved_note": "lot 1 validé par Vovotte le 27/11/2026",
+      "published_at": "2026-12-04T23:34:35.949Z",
+      "ig_media_id": "18654390817018507",
+      "permalink": "https://www.instagram.com/p/Dgi5VCbHBSD/"
     },
     {
       "n": 6,
