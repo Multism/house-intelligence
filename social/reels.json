@@ -153,5 +153,52 @@
    "https://www.manualslib.com/manual/3378574/Roland-Tb-303.html"
   ],
   "checked": "2026-12-04"
+ },
+ {
+  "slug": "tr-707-rim-shot-groove",
+  "machine": "Roland TR-707",
+  "year": 1985,
+  "style": "Rim shot groove",
+  "bpm": 122,
+  "engine": "707",
+  "lanes": [
+   {
+    "k": "kick",
+    "name": "Kick",
+    "p": "x...x...x...x...",
+    "txt": "Kick on every beat. On the 707 you see the pattern: a grid of dots shows where each voice falls."
+   },
+   {
+    "k": "rim",
+    "name": "Rim shot",
+    "p": "...x..x....x..x.",
+    "txt": "Rim shot around the beat. Tap write lets you play a part in live, in time with a rim shot click."
+   },
+   {
+    "k": "ch",
+    "name": "Closed hat",
+    "p": "xx.xxx.xxx.xxx.x",
+    "txt": "Closed hat on the 16ths. The 707 has 15 digital voices, one Level knob each, no tuning."
+   },
+   {
+    "k": "oh",
+    "name": "Open hat",
+    "p": "..x...x...x...x.",
+    "txt": "Open hat on the off-beats. On the 707 closed and open hats can never sound at the same time."
+   }
+  ],
+  "status": "draft",
+  "references": [
+   "https://archive.org/stream/synthmanual-roland-tr-707-owners-manual/rolandtr-707ownersmanual_djvu.txt",
+   "https://www.muzines.co.uk/articles/roland-tr707/11672",
+   "https://archive.org/download/roland_Roland_TR707/Roland_TR707_text.pdf"
+  ],
+  "checked": "2026-12-04",
+  "verify": [
+   "Année 1985 : banc d'essai One Two Testing de février 1985 (machine disponible à 499 £) et manuel de service de juillet 1985 ; date de sortie exacte non trouvée",
+   "Résolution des samples (cymbales en 6 bits, autres sons en 8 bits) : rapportée par Wikipedia d'après le manuel de service (p. 5), copie consultée sans ce chiffre et copie citée inaccessible. Non affiché",
+   "Shuffle (nombre de niveaux) : passage du manuel non lu, non affiché",
+   "Confirmé : 15 voix numériques, réglage Level par voix (manuel), sons non accordables (One Two Testing, fév. 1985), grille de points (One Two Testing), tap write sur un clic de rim shot (manuel), charlestons fermée et ouverte impossibles en même temps (manuel)"
+  ]
  }
 ]
