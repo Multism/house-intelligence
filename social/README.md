@@ -58,4 +58,8 @@ le motif complet puis chaque ligne isolée avec une phrase d'explication. Style 
 - Le son est une émulation (moteur Pulse du site), l'écran le dit. Les textes décrivent le fonctionnement des machines ;
   aucune attribution machine → disque sans source. Les points de `verify` sont levés avant toute publication.
 - Une phrase tient en trois lignes (environ 90 caractères), sinon elle déborde du cadre.
-- Pas encore de publication automatique : ce format vient en plus de la file, après validation.
+- Publication : un reel validé entre dans `social/posts.json` comme un post (`"kind": "reel"`, `status`, `not_before`), avec
+  `social/media/<nn>-<slug>/reel.mp4` (copie du rendu) et `caption.txt`. Il prend un créneau lundi/mercredi/vendredi ; la file passe
+  par date `not_before` puis par `n`, donc un reel inséré décale la suite d'un créneau. La vidéo est servie par le site
+  (house-intelligence.pages.dev) : elle doit être fusionnée et déployée avant le créneau. Comme pour les carrousels, rien ne part
+  tant que le statut n'est pas `approved`.
