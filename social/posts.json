@@ -808,9 +808,10 @@
       "kind": "reel",
       "reel": "tr-909-four-to-the-floor",
       "machine": "tr-909",
-      "status": "draft",
+      "status": "approved",
       "not_before": "2026-12-10",
-      "note": "Premier reel machines, juste après le carrousel TR-909 (9/12). Validé → publié au créneau du vendredi 11/12 ; la suite de la file glisse d'un créneau (dernier post le 8/2/2027)."
+      "note": "Premier reel machines, juste après le carrousel TR-909 (9/12). Validé → publié au créneau du vendredi 11/12 ; la suite de la file glisse d'un créneau (dernier post le 8/2/2027).",
+      "approved": "2026-12-05"
     }
   ]
 }
