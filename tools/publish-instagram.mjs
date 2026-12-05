@@ -9,7 +9,10 @@
 //
 // Règles :
 // - seul un post au statut "approved" est publié (validation humaine), un seul par lancement, dans l'ordre de n ;
-//   un champ facultatif "not_before": "AAAA-MM-JJ" le retient jusqu'à cette date ;
+//   un champ facultatif "not_before": "AAAA-MM-JJ" le retient jusqu'à cette date ; le prochain post est celui dont la
+//   date est la plus ancienne, puis le plus petit n (un post inséré avec une date plus ancienne passe devant et la file glisse) ;
+// - un reel ("kind": "reel") est la vidéo social/media/<nn>-<slug>/reel.mp4 (copiée depuis `node tools/reels.mjs <slug>`),
+//   servie par le site (house-intelligence.pages.dev, type video/mp4) après le déploiement qui suit la fusion ;
 // - les images sont celles de social/media/<nn>-<slug>/01.jpg, 02.jpg… (rendues par `node tools/instagram.mjs media <n>`),
 //   servies en https depuis le dépôt public (raw.githubusercontent.com) ; la légende est social/media/<nn>-<slug>/caption.txt ;
 // - après publication, le post passe en "published" avec la date, l'identifiant et le lien Instagram.
@@ -33,6 +36,7 @@ const QUEUE_FILE = join(ROOT, "social", "posts.json");
 const SITE = (process.env.MEDIA_BASE_URL || process.env.SITE_URL || "https://raw.githubusercontent.com/Multism/house-intelligence/main").replace(/\/$/, "");
 // Jeton « Instagram Login » (commence par IG…) → graph.instagram.com ; jeton Facebook (EAA…) → graph.facebook.com.
 const HOST = process.env.GRAPH_HOST || ((process.env.IG_ACCESS_TOKEN || "").trim().startsWith("IG") ? "graph.instagram.com" : "graph.facebook.com");
+const VIDEO_BASE = (process.env.VIDEO_BASE_URL || "https://house-intelligence.pages.dev").replace(/\/$/, "");
 const GRAPH = `https://${HOST}/${process.env.GRAPH_VERSION || "v23.0"}`;
 const IG = (process.env.IG_USER_ID || "").trim();
 const TOKEN = (process.env.IG_ACCESS_TOKEN || "").trim();
@@ -70,7 +74,7 @@ function nextPost(posts) {
   const today = new Date().toISOString().slice(0, 10);
   return posts
     .filter((p) => p.status === "approved" && (!p.not_before || p.not_before <= today) && (p.channel === COUP_CHANNEL) === COUP)
-    .sort((a, b) => a.n - b.n)[0];
+    .sort((a, b) => (a.not_before || "").localeCompare(b.not_before || "") || a.n - b.n)[0];
 }
 
 const folderOf = (post) => `${String(post.n).padStart(2, "0")}-${post.slug}`;
@@ -78,6 +82,14 @@ const folderOf = (post) => `${String(post.n).padStart(2, "0")}-${post.slug}`;
 function mediaOf(post) {
   const folder = folderOf(post);
   const dir = join(ROOT, "social", "media", folder);
+  if (post.kind === "reel") {
+    const vid = join(dir, "reel.mp4");
+    if (!existsSync(vid) || statSync(vid).size < 200000) fail(`Vidéo absente ou suspecte : social/media/${folder}/reel.mp4. Rien n'a été publié.`);
+    const caption = existsSync(join(dir, "caption.txt")) ? readFileSync(join(dir, "caption.txt"), "utf8").trim() : "";
+    if (!caption) fail(`Légende absente : social/media/${folder}/caption.txt`);
+    if (caption.length > 2200) fail(`Légende trop longue (${caption.length} caractères, 2200 au plus).`);
+    return { urls: [`${VIDEO_BASE}/social/media/${folder}/reel.mp4`], caption, reel: true };
+  }
   if (!existsSync(dir)) fail(`Images absentes : social/media/${folder}/ (lancer « node tools/instagram.mjs media ${post.n} »).`);
   const images = readdirSync(dir).filter((f) => /^\d+\.jpg$/.test(f)).sort();
   if (!images.length || images.length > 10) fail(`social/media/${folder}/ doit contenir de 1 à 10 images JPEG (trouvé ${images.length}).`);
@@ -91,28 +103,28 @@ function mediaOf(post) {
   return { urls: images.map((f) => `${SITE}/social/media/${folder}/${f}`), caption };
 }
 
-async function assertOnline(urls) {
+async function assertOnline(urls, want = "jpeg") {
   for (const u of urls) {
     // Juste après un push, raw.githubusercontent.com peut mettre une minute à servir un nouveau fichier.
     let res, type = "";
     for (let i = 0; i < 8; i++) {
       res = await fetch(u, { method: "HEAD" });
       type = res.headers.get("content-type") || "";
-      if (res.ok && type.includes("jpeg")) break;
+      if (res.ok && type.includes(want)) break;
       await sleep(15000);
     }
-    if (!res.ok || !type.includes("jpeg")) fail(`Image pas encore en ligne : ${u} (HTTP ${res.status}, ${type || "sans type"}). Le post est-il bien fusionné sur main ?`);
+    if (!res.ok || !type.includes(want)) fail(`Fichier pas encore en ligne : ${u} (HTTP ${res.status}, ${type || "sans type"}). Le post est-il bien fusionné sur main (et le site déployé, pour un reel) ?`);
   }
 }
 
-async function waitReady(id) {
-  for (let i = 0; i < 30; i++) {
+async function waitReady(id, tries = 30) {
+  for (let i = 0; i < tries; i++) {
     const { status_code } = await graph("GET", id, { fields: "status_code" });
     if (status_code === "FINISHED") return;
     if (status_code === "ERROR" || status_code === "EXPIRED") throw new Error(`Conteneur ${id} : ${status_code}`);
     await sleep(5000);
   }
-  throw new Error(`Conteneur ${id} toujours pas prêt après 2 min 30.`);
+  throw new Error(`Conteneur ${id} toujours pas prêt après ${tries * 5} s.`);
 }
 
 // ---------------------------------------------------------------------------
@@ -168,8 +180,8 @@ if (!DRY || CHECK) {
   }
 }
 
-const { urls, caption } = mediaOf(post);
-await assertOnline(urls);
+const { urls, caption, reel } = mediaOf(post);
+await assertOnline(urls, reel ? "video/mp4" : "jpeg");
 
 if (DRY) {
   summary(`🧪 Essai à blanc : le post n° ${post.n} « ${post.slug} » serait publié (${urls.length} image${urls.length > 1 ? "s" : ""}).`);
@@ -190,7 +202,10 @@ if (already) {
 } else {
   try {
     let creation;
-    if (urls.length === 1) {
+    if (reel) {
+      creation = (await graph("POST", `${IG}/media`, { media_type: "REELS", video_url: urls[0], caption, share_to_feed: "true", thumb_offset: "1000" })).id;
+      await waitReady(creation, 120); // traitement vidéo : jusqu'à 10 min
+    } else if (urls.length === 1) {
       creation = (await graph("POST", `${IG}/media`, { image_url: urls[0], caption })).id;
     } else {
       const children = [];
