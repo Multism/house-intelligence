@@ -25,6 +25,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from "node
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
+import { hashtagsFor } from "./hashtags.mjs";
 
 const SITE_SHORT = "house-intelligence.pages.dev";
 
@@ -65,7 +66,13 @@ const W = FR
 
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const tag = (s) => "#" + String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/&/g, "and").replace(/[^a-zA-Z0-9]/g, "").toLowerCase();
-const BASE_TAGS = ["#housemusic", "#househistory", "#vinyl", "#djculture", "#clubculture"];
+// Première ligne de légende : c'est elle qu'on lit avant « plus ». Si elle n'est qu'une étiquette (« Titre · Artiste · Ville, année »),
+// l'accroche du post (hook, déjà validée, affichée sur la couverture) passe devant ; l'étiquette reste juste en dessous.
+const withHook = (caption, hook) => {
+  const first = String(caption).split("\n")[0];
+  return hook && first.includes(" · ") && !String(caption).includes(hook) ? `${hook}\n\n${caption}` : caption;
+};
+const topGenres = (recs, k = 2) => Object.entries(recs.reduce((a, t) => ((a[t.genre] = (a[t.genre] || 0) + 1), a), {})).sort((a, b) => b[1] - a[1]).slice(0, k).map(([g]) => g);
 const firstSentence = (s) => (String(s).match(/^.+?[.!?](\s|$)/) || [s])[0].trim();
 const short = (s) => String(s || "").replace(/ \(.*\)$/, "");
 const gearName = (id) => byMachine[id]?.name.replace(/^Roland |^Akai |^E-mu |^Yamaha | Rhythm Composer| Bass Line/g, "") || id;
@@ -209,11 +216,13 @@ function recordPost(t, q = queued(t.id)) {
      <div><dt>${W.energy}</dt><dd>${t.energy}/10</dd></div><div><dt>${W.year}</dt><dd>${q?.year || t.year}</dd></div></dl>
      <div class="cta">${W.more}<b>${esc(url)}</b></div>`),
   ];
+  const l7 = metro.lines.find((l) => l.id === "L7")?.stations.some((sid) => (metro.stations[sid]?.tracks || []).includes(t.id));
+  const tags = hashtagsFor({ kind: "track", n: q?.n, scenes: [t.scene].filter(Boolean), genres: [t.genre], artists: [t.artist], labels: [t.label],
+    machines: (t.gear || []).filter((id) => byMachine[id]), cities: [t.city], lines: l7 ? ["L7"] : [], years: [t.year], extra: q?.hashtags }).join(" ");
   const caption = q?.caption && !FR
-    ? joinCaption([q.caption, "", q.hashtags.join(" ")])
+    ? joinCaption([withHook(q.caption, q.hook), "", tags])
     : joinCaption([`${t.title} · ${t.artist} · ${t.city}, ${t.year}`, "", f(t, "why_this_record"), "", f(t, "construction"), "",
-        `${t.bpm} BPM · ${t.camelot_key} · ${W.energy} ${t.energy}/10`, "", `🔗 ${url} (${W.linkBio})`, "",
-        [...new Set([g ? tag(g.name) : "", tag(t.artist), ...(t.gear || []).filter((id) => byMachine[id]).map(tag), ...BASE_TAGS])].filter((x) => x.length > 2).join(" ")]);
+        `${t.bpm} BPM · ${t.camelot_key} · ${W.energy} ${t.energy}/10`, "", `🔗 ${url} (${W.linkBio})`, "", tags]);
   return { slug: q ? `${String(q.n).padStart(2, "0")}-${q.slug}` : `disque-${t.id}`, color: c, slides, caption };
 }
 
@@ -231,7 +240,7 @@ function featurePost(q) {
     content(`<div class="k">${esc(q.kicker || "House Intelligence")}</div><h2>${esc(q.title)}</h2><div class="fit"><p>${esc(q.hook || "")}</p></div>
      <div class="cta">${W.tryIt}<b>${SITE_SHORT}</b></div>`),
   ];
-  return { slug: `${String(q.n).padStart(2, "0")}-${q.slug}`, color: c, slides, caption: joinCaption([q.caption || "", "", (q.hashtags || []).join(" ")]) };
+  return { slug: `${String(q.n).padStart(2, "0")}-${q.slug}`, color: c, slides, caption: joinCaption([withHook(q.caption || "", q.hook), "", hashtagsFor({ kind: "feature", n: q.n, genres: [...new Set(linked.map((b) => b.t.genre))], extra: q.hashtags }).join(" ")]) };
 }
 
 function machinePost(m, q) {
@@ -247,8 +256,9 @@ function machinePost(m, q) {
       ? content(`<div class="k">${W.heard}</div><h2>${W.records(used.length)}</h2><ul class="list">${used.map((t) => `<li>${esc(short(t.title))} — ${esc(t.artist)}<span>${t.year}</span></li>`).join("")}</ul><div class="cta">${W.booth}<b>${esc(url)}</b></div>`)
       : textSlide(W.trivia, W.trivia, f(m, "trivia"), `<div class="cta">${W.booth}<b>${esc(url)}</b></div>`),
   ];
-  const caption = q?.caption && !FR ? joinCaption([q.caption, "", (q.hashtags || []).join(" ")]) : joinCaption([`${m.name} (${m.year || ""})`, "", f(m, "hijack"), "", f(m, "trivia"), "", `🔗 ${url} (${W.linkBio})`, "",
-    [tag(m.id), tag(m.maker || ""), "#drummachine", "#synth", ...BASE_TAGS].filter((x) => x.length > 2).join(" ")]);
+  const mtracks = (m.tracks || []).map((id) => byTrack[id]).filter(Boolean);
+  const tags = hashtagsFor({ kind: "machine", n: q?.n, machines: [m.id], makers: [m.maker].filter(Boolean), types: [m.type || ""], genres: topGenres(mtracks), extra: q?.hashtags }).join(" ");
+  const caption = q?.caption && !FR ? joinCaption([withHook(q.caption, q.hook), "", tags]) : joinCaption([`${m.name} (${m.year || ""})`, "", f(m, "hijack"), "", f(m, "trivia"), "", `🔗 ${url} (${W.linkBio})`, "", tags]);
   return { slug: q ? `${String(q.n).padStart(2, "0")}-${q.slug}` : `machine-${m.id}`, color: c, slides, caption };
 }
 
@@ -269,8 +279,9 @@ function stationPost(sid, q) {
     content(`<div class="k">${W.listen}</div><h2>${W.records(recs.length)}</h2><ul class="list">${recs.slice(0, 7).map((t) => `<li>${esc(short(t.title))} — ${esc(t.artist)}<span>${t.year}</span></li>`).join("")}</ul>
      <div class="cta">${W.onMap}<b>${esc(url)}</b></div>`),
   ];
-  const caption = q?.caption && !FR ? joinCaption([q.caption, "", (q.hashtags || []).join(" ")])
-    : joinCaption([`${name} (${s.years})`, "", f(s, "summary"), "", `🔗 ${url} (${W.linkBio})`, "", [tag(s.name), ...BASE_TAGS].join(" ")]);
+  const tags = hashtagsFor({ kind: "station", n: q?.n, stations: [short(s.name_en || s.name)], genres: topGenres(recs, 1), lines: line ? [line.id] : [], extra: q?.hashtags }).join(" ");
+  const caption = q?.caption && !FR ? joinCaption([withHook(q.caption, hook), "", tags])
+    : joinCaption([`${name} (${s.years})`, "", f(s, "summary"), "", `🔗 ${url} (${W.linkBio})`, "", tags]);
   return { slug: q ? `${String(q.n).padStart(2, "0")}-${q.slug}` : `station-${sid}`, color: c, theme: "light", slides, caption };
 }
 
@@ -288,9 +299,10 @@ function linePost(lid, q) {
     content(`<div class="k">${W.listen}</div><h2>${W.records(recs.length)}</h2><ul class="list">${recs.slice(0, 7).map((t) => `<li>${esc(short(t.title))} — ${esc(t.artist)}<span>${t.year}</span></li>`).join("")}</ul>
      <div class="cta">${FR ? "Toutes les stations sur le plan :" : "Every station on the map:"}<b>${esc(url)}</b></div>`),
   ];
-  const caption = q?.caption && !FR ? joinCaption([q.caption, "", (q.hashtags || []).join(" ")])
+  const tags = hashtagsFor({ kind: "line", n: q?.n, lines: [lid], genres: topGenres(recs, 3), extra: q?.hashtags }).join(" ");
+  const caption = q?.caption && !FR ? joinCaption([withHook(q.caption, hook), "", tags])
     : joinCaption([`${FR ? "Ligne" : "Line"} ${line.num} · ${name}${years ? ` · ${years}` : ""}`, "", sts.map((sid) => `${short(f(metro.stations[sid], "name"))} (${metro.stations[sid].years})`).join(" → "), "",
-        `🔗 ${url} (${W.linkBio})`, "", [tag(name), ...BASE_TAGS].join(" ")]);
+        `🔗 ${url} (${W.linkBio})`, "", tags]);
   return { slug: q ? `${String(q.n).padStart(2, "0")}-${q.slug}` : `ligne-${lid}`, color: c, theme: "light", slides, caption };
 }
 
@@ -350,7 +362,8 @@ function discoveryPost(e, q = {}) {
     e.bandcamp?.url ? `${support}: ${e.bandcamp.url.replace(/^https?:\/\//, "")}` : "",
     st ? `${FR ? "Sur le plan" : "On the map"}: ${short(f(st, "name"))} → ${stUrl}` : "", "",
     `🔗 ${journal}: ${discUrl} (${W.linkBio})`, "",
-    [...new Set([book ? "#nowreading" : "#nowplaying", "#currentfavourite", who ? tag(who) : "", publisher ? tag(publisher) : "", book ? "#musicbooks" : "", genreTag, e.bandcamp ? "#bandcamp" : "", e.kind === "nouveau" ? "#newmusic" : "", "#housemusic", "#djculture", "#clubculture"])].filter((x) => x.length > 2).join(" "),
+    hashtagsFor({ kind: "decouverte", n: q.n, base: [book ? "#nowreading" : "#nowplaying", book ? "#musicbooks" : "", genreTag, e.bandcamp ? "#bandcamp" : ""],
+      artists: who && !book ? [who] : [], labels: [book ? "" : e.label].filter(Boolean), lines: st ? [mainLine(e.station)?.id].filter(Boolean) : [], years: [e.year] }).join(" "),
   ]);
   return { slug: q.n ? `${String(q.n).padStart(2, "0")}-${q.slug}` : `decouverte-${e.id}${q.variant ? "-v" + v : ""}`, color: c, accent: NOW_ACCENT, theme: `dark now${v}`, slides, caption };
 }
@@ -414,6 +427,30 @@ if (cmd === "--posted") {
   if (!q) throw new Error(`Post introuvable dans social/posts.json : ${arg}`);
   if (FR) throw new Error("Le compte publie en anglais : pas de --fr pour media.");
   await render([fromQueue(q)], "media");
+} else if (cmd === "captions" || cmd === "caption") {
+  // Réécrit seulement caption.txt (pas les images) pour les posts encore à publier, ou pour un seul : caption <n|slug>.
+  // Un reel n'a pas de générateur de légende : on garde son texte et on remplace sa dernière ligne de hashtags.
+  const todo = cmd === "caption" ? queue.filter((p) => String(p.n) === arg || p.slug === arg) : queue.filter((q) => ["draft", "approved"].includes(q.status));
+  if (!todo.length) throw new Error(`Post introuvable dans social/posts.json : ${arg}`);
+  for (const q of todo) {
+    const dir = join(ROOT, "social", "media", `${String(q.n).padStart(2, "0")}-${q.slug}`), file = join(dir, "caption.txt");
+    let caption;
+    if (q.kind === "reel") {
+      if (!existsSync(file)) { console.log(`${q.n} : pas de caption.txt, ignoré`); continue; }
+      const body = readFileSync(file, "utf8").trim().split("\n");
+      if (/^#/.test(body.at(-1))) body.pop();
+      const r = byMachine[q.machine];
+      caption = joinCaption([withHook(body.join("\n").trim(), q.hook), "", hashtagsFor({ kind: "reel", n: q.n, machines: [q.machine].filter(Boolean), makers: [r?.maker].filter(Boolean), types: [r?.type || ""], extra: q.hashtags }).join(" ")]);
+    } else {
+      const p = fromQueue(q);
+      if (!p) { console.log(`${q.n} : type inconnu, ignoré`); continue; }
+      caption = p.caption;
+    }
+    if (caption.length > 2200) throw new Error(`${q.n} : légende trop longue (${caption.length})`);
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(file, caption + "\n");
+    console.log(`${q.n} ${q.slug} : ${(caption.match(/#[\p{L}\p{N}_]+/gu) || []).length} hashtags · ${caption.split("\n")[0].slice(0, 70)}`);
+  }
 } else if (cmd === "--next") {
   const done = new Set([...posted.map((p) => p.id), ...queue.map((q) => q.track).filter(Boolean)]);
   const next = [...tracks].sort((a, b) => a.year - b.year).filter((t) => !done.has(t.id)).slice(0, Number(arg) || 1);
@@ -427,6 +464,6 @@ else if (cmd === "machine" && byMachine[arg]) await render([machinePost(byMachin
 else if (cmd === "station" && metro.stations[arg]) await render([stationPost(arg)]);
 else if (cmd === "ligne" && metro.lines.some((l) => l.id === arg)) await render([linePost(arg)]);
 else {
-  console.log("Usage : node tools/instagram.mjs post <n|slug> | --queue | disque <id> | machine <id> | station <id> | ligne <L1…L9> | --next <n> | --posted <id> | media <n|slug>  [--fr]");
+  console.log("Usage : node tools/instagram.mjs post <n|slug> | captions | caption <n|slug> | --queue | disque <id> | machine <id> | station <id> | ligne <L1…L9> | --next <n> | --posted <id> | media <n|slug>  [--fr]");
   process.exit(1);
 }

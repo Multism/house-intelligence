@@ -15,6 +15,15 @@ Compte : @house.intelligence.archive (professionnel, relié à la Page Facebook 
    Un second passage à 20 h (Paris) rattrape un post dont la publication de 18 h aurait échoué ; les autres jours il ne fait rien.
    Le mode `check` affiche aussi la date d'expiration du jeton et le nombre de posts validés en attente.
 
+### Légendes et hashtags
+
+- Les hashtags sont calculés par `tools/hashtags.mjs` à partir des données du post (micro-scène, genre, artiste, label, machines, ville, décennie, ligne),
+  puis complétés par les `hashtags` de `posts.json` (personnes, clubs) et par des tags de communauté qui tournent selon le type de post : 8 à 12, en fin de légende.
+  Les tags géants où un petit compte se noie (#housemusic, #vinyl, #techno…) sont écartés. Pour en changer, éditer les tables de `tools/hashtags.mjs`.
+- Première ligne : si la légende commence par une étiquette (« Titre · Artiste · Ville, année »), l'accroche du post (`hook`, celle de la couverture) passe devant.
+- `node tools/instagram.mjs captions` réécrit seulement les `caption.txt` des posts à publier (sans refaire les images) ; `caption <n>` pour un seul.
+  À relancer après toute modification de `posts.json` ou de `tools/hashtags.mjs`.
+
 Types de post : `track` (disque), `feature` (fonction du site), `machine` (fiche machine) en style sombre ;
 `station` et `line` en style clair « ligne de métro ».
 
