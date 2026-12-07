@@ -21,6 +21,13 @@ Types de post : `track` (disque), `feature` (fonction du site), `machine` (fiche
 Lancement à la main : GitHub → Actions → Instagram → Run workflow, avec `check` (tester le jeton),
 `dry-run` (voir ce qui partirait) ou `publish`.
 
+Déclencheur à l'heure : le cron de GitHub Actions part souvent avec plusieurs heures de retard. Un service externe gratuit,
+[cron-job.org](https://cron-job.org), lance donc le workflow à 18 h et 20 h (Europe/Paris) les lundi, mercredi et vendredi :
+requête `POST https://api.github.com/repos/Multism/house-intelligence/actions/workflows/instagram.yml/dispatches`,
+corps `{"ref":"main","inputs":{"mode":"publish"}}`, en-têtes `Accept: application/vnd.github+json` et
+`Authorization: Bearer <jeton>`. Le jeton est un *fine-grained token* limité à ce dépôt, permission **Actions : Read and write**,
+stocké seulement dans cron-job.org. Réponse attendue : HTTP 204. Le cron GitHub reste en place comme secours.
+
 ## Coups de cœur (rubrique « En ce moment »)
 
 Chaque nouvelle entrée de `data/decouvertes.json` devient un post « Current favourite » : style sombre avec un bandeau jaune

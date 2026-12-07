@@ -3,6 +3,9 @@
 # GitHub retarde ou saute souvent les tâches programmées à l'heure pile, très chargées.
 # GitHub peut lancer une tâche programmée avec quelques minutes à une heure de retard.
 # Lancement à la main : onglet Actions → « Instagram » → Run workflow (essai à blanc ou vérification possibles).
+# Déclencheur externe : cron-job.org appelle l'API GitHub (workflow_dispatch, mode « publish ») à 18 h et 20 h,
+# heure de Paris, les lundi, mercredi et vendredi. Les crons ci-dessous restent en secours : un passage en trop
+# ne republie rien, car chaque post a sa date not_before et la file est relue sur main juste avant de publier.
 name: Instagram
 
 on:
@@ -30,7 +33,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      # ref: main = la file la plus récente, même si ce passage a attendu derrière un autre (évite un doublon).
       - uses: actions/checkout@v5
+        with:
+          ref: main
       - uses: actions/setup-node@v5
         with:
           node-version: 22
