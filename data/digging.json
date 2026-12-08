@@ -154,6 +154,67 @@
       "references": [
         "https://www.thevinylfactory.com/features/abigail-adams-movin-records"
       ]
+    },
+    {
+      "name": "Metroplex",
+      "city": "Detroit",
+      "city_en": "Detroit",
+      "desc": "Fondé en 1985 par Juan Atkins, qui y publie surtout sous les noms Model 500 et Infiniti.",
+      "desc_en": "Founded in 1985 by Juan Atkins, who released most of his work there as Model 500 and Infiniti.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Metroplex_(record_label)"
+      ]
+    },
+    {
+      "name": "Transmat",
+      "city": "Detroit",
+      "city_en": "Detroit",
+      "desc": "Fondé en 1986 par Derrick May ; sous-label Fragile.",
+      "desc_en": "Founded in 1986 by Derrick May; sub-label Fragile.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Transmat"
+      ]
+    },
+    {
+      "name": "Fragile Records",
+      "city": "Detroit",
+      "city_en": "Detroit",
+      "desc": "Filiale de Transmat, où Carl Craig publie ses premiers disques sous le nom BFC.",
+      "desc_en": "Transmat subsidiary where Carl Craig released his first records as BFC.",
+      "references": [
+        "https://ra.co/reviews/23456"
+      ]
+    },
+    {
+      "name": "KMS",
+      "city": "Detroit",
+      "city_en": "Detroit",
+      "desc": "Le label de Kevin Saunderson, lancé en 1987 selon NPR.",
+      "desc_en": "Kevin Saunderson's label, started in 1987 according to NPR.",
+      "references": [
+        "https://www.npr.org/2012/06/18/155293994/first-listen-kevin-saunderson-kms-25th-anniversary-classics"
+      ]
+    },
+    {
+      "name": "Acacia Records",
+      "city": "Detroit",
+      "city_en": "Detroit",
+      "desc": "Fondé en 1990 par Kelli « K-HAND » Hand, d'abord sous le nom UK House Records, puis rebaptisé d'après une rue de Detroit.",
+      "desc_en": "Founded in 1990 by Kelli \"K-HAND\" Hand, first as UK House Records, then renamed after a Detroit street.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Kelli_Hand",
+        "https://ra.co/news/75766"
+      ]
+    },
+    {
+      "name": "Planet E",
+      "city": "Detroit",
+      "city_en": "Detroit",
+      "desc": "Le label de Carl Craig, fondé en 1991.",
+      "desc_en": "Carl Craig's label, founded in 1991.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Carl_Craig"
+      ]
     }
   ],
   "artists": [
@@ -297,6 +358,82 @@
       "references": [
         "https://ra.co/reviews/24300"
       ]
+    },
+    {
+      "name": "Derrick May",
+      "aliases": [
+        "Rhythim Is Rhythim",
+        "Mayday"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Derrick_May_(musician)"
+      ]
+    },
+    {
+      "name": "Juan Atkins",
+      "aliases": [
+        "Model 500",
+        "Infiniti"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Metroplex_(record_label)"
+      ]
+    },
+    {
+      "name": "Kevin Saunderson",
+      "aliases": [
+        "Reese",
+        "Reese & Santonio",
+        "E-Dancer"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Kevin_Saunderson"
+      ]
+    },
+    {
+      "name": "Inner City",
+      "type": "collaboration",
+      "members": [
+        "Kevin Saunderson",
+        "Paris Grey"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Kevin_Saunderson"
+      ]
+    },
+    {
+      "name": "Carl Craig",
+      "aliases": [
+        "Psyche",
+        "BFC",
+        "Paperclip People",
+        "69",
+        "Innerzone Orchestra"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Carl_Craig"
+      ]
+    },
+    {
+      "name": "K-HAND",
+      "real_name": "Kelli Hand",
+      "references": [
+        "https://en.wikipedia.org/wiki/Kelli_Hand"
+      ]
+    },
+    {
+      "name": "Octave One",
+      "type": "collective",
+      "members": [
+        "Lawrence Burden",
+        "Lenny Burden"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Octave_One"
+      ],
+      "verify": [
+        "Lorne, Lynell et Lance Burden sont parfois associés au groupe"
+      ]
     }
   ],
   "entries": [
@@ -420,6 +557,113 @@
       ],
       "verify": [
         "Date de sortie exacte (annoncée en juillet 2015) et numéro de catalogue"
+      ]
+    },
+    {
+      "id": "goodbye-kiss",
+      "artist": "Eddie \"Flashin\" Fowlkes",
+      "title": "Goodbye Kiss",
+      "label": "Metroplex",
+      "catalog": "M-006",
+      "year": 1986,
+      "format": "12\"",
+      "references": [
+        "https://en.wikipedia.org/wiki/Metroplex_(record_label)"
+      ],
+      "verify": [
+        "Une liste Instagram le date de 1990 ; la discographie de Metroplex donne 1986"
+      ]
+    },
+    {
+      "id": "sound-of-stereo-off-to-battle",
+      "artist": "Model 500",
+      "title": "Sound Of Stereo / Off To Battle",
+      "label": "Metroplex",
+      "catalog": "M-011",
+      "year": 1987,
+      "format": "12\"",
+      "references": [
+        "https://en.wikipedia.org/wiki/Metroplex_(record_label)",
+        "https://forcedexposure.com/Labels/METROPLEX.html"
+      ],
+      "verify": [
+        "Une liste Instagram date Off To Battle de 1988"
+      ]
+    },
+    {
+      "id": "when-we-used-to-play",
+      "artist": "Blake Baxter",
+      "title": "When We Used To Play",
+      "label": "KMS",
+      "year": 1987,
+      "format": "12\"",
+      "note": "Réédité en 2017 par Mint Condition (MC 011).",
+      "note_en": "Reissued in 2017 by Mint Condition (MC 011).",
+      "references": [
+        "https://en.wikipedia.org/wiki/Blake_Baxter",
+        "https://www.rushhour.nl/node/145731"
+      ],
+      "verify": [
+        "Catalogue KMS original (KMS-011 cité par Wikipedia sans attribution claire)",
+        "Une liste Instagram le date de 1988"
+      ]
+    },
+    {
+      "id": "blake-baxter-sexuality",
+      "artist": "Blake Baxter",
+      "title": "Sexuality",
+      "label": "Incognito",
+      "year": 1989,
+      "format": "12\"",
+      "references": [
+        "https://en.wikipedia.org/wiki/Blake_Baxter"
+      ],
+      "verify": [
+        "Catalogue ; une liste Instagram le place à tort chez KMS"
+      ]
+    },
+    {
+      "id": "bfc-evolution",
+      "artist": "BFC",
+      "title": "Evolution",
+      "label": "Fragile Records",
+      "catalog": "FRG2",
+      "year": 1990,
+      "release_date": "1990-05",
+      "format": "12\"",
+      "tracks": [
+        "Evolution",
+        "Galaxy",
+        "Static Friendly",
+        "It's A Shame"
+      ],
+      "note": "Carl Craig, enregistré chez ses parents et dans le loft de Derrick May (TR-808, DX100, sampleur Roland S10, selon RA).",
+      "note_en": "Carl Craig, recorded at his parents' house and in Derrick May's loft (TR-808, DX100, Roland S10 sampler, per RA).",
+      "references": [
+        "https://ra.co/reviews/23456"
+      ]
+    },
+    {
+      "id": "psyche-crackdown",
+      "artist": "Psyche",
+      "title": "Crackdown",
+      "label": "Transmat",
+      "year": 1990,
+      "format": "12\"",
+      "tracks": [
+        "Crack Down",
+        "From Beyond",
+        "Neurotic Behavior (Mayday Reproduction Mix)",
+        "Andromeda"
+      ],
+      "note": "Carl Craig, avec l'aide de Derrick May à la production.",
+      "note_en": "Carl Craig, with production help from Derrick May.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Carl_Craig",
+        "https://row.rarevinyl.com/products/carl-craig-crackdown-us-12-inch-vinyl-single-maxi-ms-12-853581"
+      ],
+      "verify": [
+        "Catalogue MS-12 relevé sur un repressage « Transmat Classics » des années 1990, à confirmer pour l'original"
       ]
     }
   ]
