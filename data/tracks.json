@@ -10205,6 +10205,455 @@
         "BPM, clé Camelot et énergie : valeurs éditoriales à mesurer sur le pressage original"
       ],
       "verified": false
+    },
+    {
+      "country": "USA",
+      "country_en": "USA",
+      "continent": "Amérique du Nord",
+      "continent_en": "North America",
+      "city": "Detroit",
+      "city_en": "Detroit",
+      "genre": "detroit",
+      "verified": false,
+      "id": "nude-photo",
+      "title": "Nude Photo",
+      "artist": "Rhythim Is Rhythim",
+      "year": 1987,
+      "label": "Transmat",
+      "era": "era-1",
+      "bpm": 125,
+      "camelot_key": "8A",
+      "energy": 7,
+      "gear": [],
+      "gear_en": [],
+      "construction": "Analyse d'écoute : une boîte à rythmes sèche et rapide, des stabs de synthé nerveux et une ligne mélodique qui tourne en boucle. Le morceau sonne plus brut et plus anguleux que Strings of Life, sorti la même année.",
+      "construction_en": "Listening analysis: a dry, fast drum machine, nervous synth stabs and a looping melodic line. It sounds rawer and more angular than Strings of Life, released the same year.",
+      "producer_origins": "Rhythim Is Rhythim est le nom de Derrick May. Wikipedia attribue l'écriture de Nude Photo à Thomas Barnett.",
+      "producer_origins_en": "Rhythim Is Rhythim is Derrick May's moniker. Wikipedia credits the writing of Nude Photo to Thomas Barnett.",
+      "club_sociology": "Selon Neil Rushton (Red Bull Music Academy), c'est le numéro inscrit sur un disque Transmat, « Nude Photo, je crois », qui lui permet de joindre Detroit. Ce contact mène à la compilation Techno! de 1988 et à l'arrivée de Detroit au Royaume-Uni.",
+      "club_sociology_en": "According to Neil Rushton (Red Bull Music Academy), it was the phone number printed on a Transmat release, \"Nude Photo, I think\", that let him reach Detroit. That contact led to the 1988 Techno! compilation and to Detroit's arrival in Britain.",
+      "queer_ballroom_axis": "Pas d'axe queer explicite.",
+      "queer_ballroom_axis_en": "No explicit queer axis.",
+      "archive_ref": {
+        "note": "Derrick May (Wikipedia) et récit de Neil Rushton (Red Bull Music Academy, 2018).",
+        "note_en": "Derrick May (Wikipedia) and Neil Rushton's account (Red Bull Music Academy, 2018)."
+      },
+      "why_this_record": "Le disque qui ouvre le catalogue Transmat aux oreilles britanniques, et un crédit d'écriture à rendre à Thomas Barnett.",
+      "why_this_record_en": "The record that opened the Transmat catalogue to British ears, and a writing credit owed to Thomas Barnett.",
+      "tags": [
+        "machine",
+        "futurism",
+        "uk-link",
+        "us"
+      ],
+      "youtube": [
+        "I7HiL2m63pQ"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Derrick_May_(musician)",
+        "https://daily.redbullmusicacademy.com/2018/05/when-detroit-techno-came-to-the-uk"
+      ],
+      "verify": [
+        "Numéro de catalogue Transmat et mois de sortie",
+        "Place de Nude Photo dans la chronologie de Transmat (premier disque du label ?)",
+        "Part exacte de Thomas Barnett dans la production",
+        "BPM, clé Camelot et énergie : valeurs éditoriales estimées, à mesurer sur le pressage original"
+      ]
+    },
+    {
+      "country": "USA",
+      "country_en": "USA",
+      "continent": "Amérique du Nord",
+      "continent_en": "North America",
+      "city": "Detroit",
+      "city_en": "Detroit",
+      "genre": "detroit",
+      "verified": false,
+      "id": "it-is-what-it-is",
+      "title": "It Is What It Is",
+      "artist": "Rhythim Is Rhythim",
+      "year": 1988,
+      "label": "Transmat",
+      "era": "era-1",
+      "bpm": 120,
+      "camelot_key": "5A",
+      "energy": 6,
+      "gear": [
+        "Échantillons de cordes (Orchestra Hall, Detroit)"
+      ],
+      "gear_en": [
+        "String samples (Orchestra Hall, Detroit)"
+      ],
+      "construction": "Selon Music Technology (1990), les sons de cordes viennent d'échantillons enregistrés par May à l'Orchestra Hall de Detroit. Analyse d'écoute : un groove plus lent et plus aéré que Strings of Life, où les cordes flottent au-dessus de la rythmique.",
+      "construction_en": "According to Music Technology (1990), the string sounds come from samples May recorded at Detroit's Orchestra Hall. Listening analysis: a slower, airier groove than Strings of Life, with strings floating above the rhythm.",
+      "producer_origins": "Derrick May, sous son nom Rhythim Is Rhythim, sur son propre label Transmat. Le maxi réunit It Is What It Is, Feel Surreal et Beyond The Dance.",
+      "producer_origins_en": "Derrick May, as Rhythim Is Rhythim, on his own Transmat label. The 12\" gathers It Is What It Is, Feel Surreal and Beyond The Dance.",
+      "club_sociology": "Wikipedia range le titre parmi le meilleur de Transmat entre 1987 et 1989. Il montre la face contemplative d'une musique qu'on réduit souvent à la vitesse.",
+      "club_sociology_en": "Wikipedia lists the track among Transmat's best work of 1987–1989. It shows the contemplative side of a music often reduced to speed.",
+      "queer_ballroom_axis": "Pas d'axe queer explicite.",
+      "queer_ballroom_axis_en": "No explicit queer axis.",
+      "archive_ref": {
+        "note": "Simon Trask, « Techno Rhythim », Music Technology, novembre 1990 (entretien avec Derrick May).",
+        "note_en": "Simon Trask, \"Techno Rhythim\", Music Technology, November 1990 (interview with Derrick May)."
+      },
+      "why_this_record": "Un orchestre de Detroit échantillonné et rejoué par une machine : le futurisme de May a aussi des racines dans la musique classique de sa ville.",
+      "why_this_record_en": "A Detroit orchestra sampled and replayed by a machine: May's futurism also has roots in his city's classical music.",
+      "tags": [
+        "machine",
+        "deep",
+        "futurism",
+        "us"
+      ],
+      "youtube": [
+        "UBW-7uI5ABw"
+      ],
+      "references": [
+        "https://www.muzines.co.uk/articles/techno-rhythim/452",
+        "https://en.wikipedia.org/wiki/Derrick_May_(musician)"
+      ],
+      "verify": [
+        "Catalogue original (MS6 relevé sur un pressage de 1992 seulement)",
+        "Ordre des faces et versions du maxi original",
+        "BPM, clé Camelot et énergie : valeurs éditoriales estimées, à mesurer sur le pressage original"
+      ]
+    },
+    {
+      "country": "USA",
+      "country_en": "USA",
+      "continent": "Amérique du Nord",
+      "continent_en": "North America",
+      "city": "Detroit",
+      "city_en": "Detroit",
+      "genre": "detroit",
+      "verified": false,
+      "id": "the-sound",
+      "title": "The Sound",
+      "artist": "Reese & Santonio",
+      "year": 1987,
+      "label": "KMS",
+      "era": "era-1",
+      "bpm": 122,
+      "camelot_key": "4A",
+      "energy": 7,
+      "gear": [],
+      "gear_en": [],
+      "construction": "Analyse d'écoute : un riff de synthé court et obsédant répété sur une rythmique sèche, presque sans autre événement. Tout repose sur la tension du motif.",
+      "construction_en": "Listening analysis: a short, obsessive synth riff repeated over a dry beat, with almost nothing else happening. Everything rests on the tension of the motif.",
+      "producer_origins": "Reese & Santonio est un nom de Kevin Saunderson, avec Santonio Echols. Le disque sort sur KMS, le label de Saunderson. Saunderson le compte parmi ses premières vraies réussites.",
+      "producer_origins_en": "Reese & Santonio is a Kevin Saunderson moniker, with Santonio Echols. The record came out on KMS, Saunderson's label. Saunderson counts it among his first real successes.",
+      "club_sociology": "Selon Saunderson, le disque marche au Paradise Garage, à Chicago et à Detroit. Red Bull Music Academy le décrit comme le lien qui a mené à la vraie exposition des producteurs de Detroit au Royaume-Uni : Derrick May le recommande à Neil Rushton fin 1987.",
+      "club_sociology_en": "According to Saunderson, the record worked at the Paradise Garage, in Chicago and in Detroit. Red Bull Music Academy calls it the link that led to real UK exposure for Detroit producers: Derrick May recommended it to Neil Rushton in late 1987.",
+      "queer_ballroom_axis": "Un succès au Paradise Garage, club noir et gay de Larry Levan, selon Saunderson : la techno de Detroit passe aussi par ce dancefloor.",
+      "queer_ballroom_axis_en": "A hit at the Paradise Garage, Larry Levan's Black gay club, according to Saunderson: Detroit techno also passed through that dancefloor.",
+      "archive_ref": {
+        "note": "Entretien de Kevin Saunderson (Music Is My Sanctuary) et récit de Neil Rushton (Red Bull Music Academy, 2018).",
+        "note_en": "Kevin Saunderson interview (Music Is My Sanctuary) and Neil Rushton's account (Red Bull Music Academy, 2018)."
+      },
+      "why_this_record": "Le disque par lequel Detroit entre au Royaume-Uni, joué d'abord dans les clubs house de New York et de Chicago.",
+      "why_this_record_en": "The record through which Detroit entered Britain, first played in New York and Chicago house clubs.",
+      "tags": [
+        "machine",
+        "uk-link",
+        "us"
+      ],
+      "youtube": [
+        "FQbR1dld8IQ"
+      ],
+      "references": [
+        "https://www.musicismysanctuary.com/?p=9114",
+        "https://daily.redbullmusicacademy.com/2018/05/when-detroit-techno-came-to-the-uk"
+      ],
+      "verify": [
+        "Numéro de catalogue KMS",
+        "Rôle exact de Santonio Echols (la source consultée ne crédite que Saunderson)",
+        "Machines utilisées",
+        "BPM, clé Camelot et énergie : valeurs éditoriales estimées, à mesurer sur le pressage original"
+      ]
+    },
+    {
+      "country": "USA",
+      "country_en": "USA",
+      "continent": "Amérique du Nord",
+      "continent_en": "North America",
+      "city": "Detroit",
+      "city_en": "Detroit",
+      "genre": "detroit",
+      "verified": false,
+      "id": "good-life",
+      "title": "Good Life",
+      "artist": "Inner City",
+      "year": 1988,
+      "label": "KMS / 10 Records",
+      "era": "era-1",
+      "bpm": 120,
+      "camelot_key": "11B",
+      "energy": 8,
+      "release_date": "1988-11-28",
+      "gear": [
+        "Casio CZ-5000",
+        "tr-909"
+      ],
+      "gear_en": [
+        "Casio CZ-5000",
+        "tr-909"
+      ],
+      "construction": "Saunderson monte l'instrumental chez lui avec un Casio CZ-5000 et une TR-909, puis loue un studio 24 heures pour la voix de Paris Grey (Wikipedia). La version originale sonne presque comme une version radio ; Juan Atkins, Derrick May et Steve « Silk » Hurley en font des remixes.",
+      "construction_en": "Saunderson built the instrumental at home on a Casio CZ-5000 and a TR-909, then rented a studio for 24 hours for Paris Grey's vocal (Wikipedia). The original mix is almost a radio version; Juan Atkins, Derrick May and Steve \"Silk\" Hurley remixed it.",
+      "producer_origins": "Écrit par Kevin Saunderson, Paris Grey, Ann Saunderson et Roy Holmon, produit par Kevin Saunderson. La chanteuse Paris Grey vient de Chicago et cosigne le texte.",
+      "producer_origins_en": "Written by Kevin Saunderson, Paris Grey, Ann Saunderson and Roy Holmon, produced by Kevin Saunderson. Singer Paris Grey is from Chicago and co-wrote the song.",
+      "club_sociology": "N° 4 au Royaume-Uni en janvier 1989, n° 1 du classement Dance Club Play de Billboard aux États-Unis, mais seulement n° 73 au Hot 100. Le succès de Detroit se joue en Europe et dans les clubs, pas à la radio américaine.",
+      "club_sociology_en": "No. 4 in the UK in January 1989, No. 1 on Billboard's Dance Club Play chart in the US, but only No. 73 on the Hot 100. Detroit's success happened in Europe and in clubs, not on American radio.",
+      "queer_ballroom_axis": "La voix de Paris Grey prolonge la tradition des divas de club, centrale dans l'imaginaire queer de la house. Saunderson insiste : « les voix, c'était 100 % Paris ».",
+      "queer_ballroom_axis_en": "Paris Grey's voice extends the club diva tradition, central to house's queer imagination. Saunderson insists: \"The vocals were 100% Paris\".",
+      "archive_ref": {
+        "note": "Article Wikipedia « Good Life (Inner City song) » (classements, crédits, conditions d'enregistrement).",
+        "note_en": "Wikipedia article \"Good Life (Inner City song)\" (charts, credits, recording conditions)."
+      },
+      "why_this_record": "Le plus grand succès vocal de Detroit, coécrit par sa chanteuse et fabriqué dans un appartement.",
+      "why_this_record_en": "Detroit's biggest vocal hit, co-written by its singer and made in an apartment.",
+      "tags": [
+        "crossover",
+        "diva",
+        "uk-link",
+        "us"
+      ],
+      "youtube": [
+        "M4_fMRNVvqA"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Good_Life_(Inner_City_song)",
+        "https://daily.redbullmusicacademy.com/2018/05/when-detroit-techno-came-to-the-uk"
+      ],
+      "verify": [
+        "Date du 28/11/1988 donnée pour le Royaume-Uni (10 Records / Virgin) ; date et catalogue de la sortie KMS américaine à confirmer",
+        "BPM, clé Camelot et énergie : valeurs éditoriales estimées, à mesurer sur le pressage original"
+      ]
+    },
+    {
+      "country": "USA",
+      "country_en": "USA",
+      "continent": "Amérique du Nord",
+      "continent_en": "North America",
+      "city": "Detroit",
+      "city_en": "Detroit",
+      "genre": "detroit",
+      "verified": false,
+      "id": "just-want-another-chance",
+      "title": "Just Want Another Chance",
+      "artist": "Reese",
+      "year": 1988,
+      "label": "Incognito",
+      "era": "era-1",
+      "bpm": 120,
+      "camelot_key": "8A",
+      "energy": 6,
+      "gear": [
+        "Casio CZ"
+      ],
+      "gear_en": [
+        "Casio CZ"
+      ],
+      "construction": "La basse « Reese » : deux oscillateurs légèrement désaccordés sur un Casio CZ (Saunderson ne sait plus si c'était le 1000, le 3000 ou le 5000), réglés jusqu'à obtenir un grondement sombre et mouvant. La version « bass-a-pella » offre la ligne nue aux sampleurs.",
+      "construction_en": "The \"Reese\" bass: two slightly detuned oscillators on a Casio CZ (Saunderson can't recall whether it was the 1000, 3000 or 5000), tweaked until they produced a dark, shifting rumble. The \"bass-a-pella\" version gave samplers the bare line.",
+      "producer_origins": "Reese est un pseudonyme de Kevin Saunderson. Le disque sort sur Incognito, pas sur KMS, contrairement à ce qu'on lit parfois.",
+      "producer_origins_en": "Reese is a Kevin Saunderson alias. The record came out on Incognito, not KMS, contrary to what is sometimes written.",
+      "club_sociology": "Pensé pour le dancefloor de New York, la basse devient ensuite la matière première de la jungle (Renegade, Terrorist, 1994), de la drum and bass techstep et de la speed garage britannique (Mixmag).",
+      "club_sociology_en": "Designed for a New York dancefloor, the bass then became raw material for jungle (Renegade, Terrorist, 1994), techstep drum and bass and British speed garage (Mixmag).",
+      "queer_ballroom_axis": "Saunderson dit l'avoir fait pour le Paradise Garage et pour que Larry Levan le joue : « ce morceau est fait pour le Paradise Garage ».",
+      "queer_ballroom_axis_en": "Saunderson says he made it for the Paradise Garage, for Larry Levan to play: \"this track is made for the Paradise Garage\".",
+      "archive_ref": {
+        "note": "Mixmag, « How Kevin Saunderson's Reese bassline transformed UK dance music » (entretien).",
+        "note_en": "Mixmag, \"How Kevin Saunderson's Reese bassline transformed UK dance music\" (interview)."
+      },
+      "why_this_record": "Une basse imaginée pour le Paradise Garage qui finit au cœur de la jungle : le fil le plus inattendu entre New York, Detroit et Londres.",
+      "why_this_record_en": "A bassline imagined for the Paradise Garage that ended up at the heart of jungle: the most unexpected thread between New York, Detroit and London.",
+      "tags": [
+        "machine",
+        "uk-link",
+        "us",
+        "deep"
+      ],
+      "youtube": [
+        "WJ-uXuyKMLY"
+      ],
+      "references": [
+        "https://mixmag.net/feature/kevin-saunderson-reese-bassline-transformed-uk-dance-music-jungle-speed-garage-drum-n-bass",
+        "https://en.wikipedia.org/wiki/Kevin_Saunderson"
+      ],
+      "verify": [
+        "Numéro de catalogue Incognito",
+        "Modèle exact du Casio CZ (CZ-1000 selon Wikipedia, incertain selon Saunderson)",
+        "BPM, clé Camelot et énergie : valeurs éditoriales estimées, à mesurer sur le pressage original"
+      ]
+    },
+    {
+      "country": "USA",
+      "country_en": "USA",
+      "continent": "Amérique du Nord",
+      "continent_en": "North America",
+      "city": "Detroit",
+      "city_en": "Detroit",
+      "genre": "detroit",
+      "verified": false,
+      "id": "octave-one-i-believe",
+      "title": "I Believe",
+      "artist": "Octave One",
+      "year": 1990,
+      "label": "Transmat",
+      "era": "era-2",
+      "bpm": 120,
+      "camelot_key": "9A",
+      "energy": 6,
+      "gear": [],
+      "gear_en": [],
+      "construction": "Analyse d'écoute : une house de Detroit chantée, nappes larges et rythmique souple, avec la voix de Lisa Newberry au premier plan. Juan Atkins en signe un remix.",
+      "construction_en": "Listening analysis: a sung Detroit house track, wide pads and a supple beat, with Lisa Newberry's voice up front. Juan Atkins made a remix.",
+      "producer_origins": "Premier disque d'Octave One, les frères Burden (Lawrence et Lenny en tête), sur le Transmat de Derrick May. Ils fondent ensuite leur label 430 West, qui réédite le titre en 2016 (4W-MS10).",
+      "producer_origins_en": "Octave One's first record, by the Burden brothers (led by Lawrence and Lenny), on Derrick May's Transmat. They then founded their own 430 West label, which reissued the track in 2016 (4W-MS10).",
+      "club_sociology": "Le titre figure sur Techno 2: The Next Generation (10 Records, 1990), la suite de la compilation qui avait fait connaître Detroit au Royaume-Uni.",
+      "club_sociology_en": "The track appears on Techno 2: The Next Generation (10 Records, 1990), the sequel to the compilation that had introduced Detroit to Britain.",
+      "queer_ballroom_axis": "Pas d'axe queer explicite.",
+      "queer_ballroom_axis_en": "No explicit queer axis.",
+      "archive_ref": {
+        "note": "Article Wikipedia « Octave One » et fiche de la réédition 430 West (Above Board Distribution).",
+        "note_en": "Wikipedia article \"Octave One\" and the 430 West reissue listing (Above Board Distribution)."
+      },
+      "why_this_record": "La deuxième génération de Detroit entre par Transmat avec un disque chanté, loin de l'image d'une techno sans voix.",
+      "why_this_record_en": "Detroit's second generation came in through Transmat with a sung record, far from the image of a voiceless techno.",
+      "tags": [
+        "deep",
+        "diva",
+        "us"
+      ],
+      "youtube": [
+        "Kzl_osw_szg"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Octave_One",
+        "https://aboveboarddist.co.uk/octave-one-feat-lisa-newberry-i-believe-transmat"
+      ],
+      "verify": [
+        "Année : 1989 dans le texte de Wikipedia, 1990 dans sa discographie et chez le distributeur",
+        "Orthographe du nom de la chanteuse : Newberry, Newbery ou Newbury selon les mentions",
+        "Catalogue Transmat original (la liste Instagram indique à tort 430 West)",
+        "BPM, clé Camelot et énergie : valeurs éditoriales estimées, à mesurer sur le pressage original"
+      ]
+    },
+    {
+      "country": "USA",
+      "country_en": "USA",
+      "continent": "Amérique du Nord",
+      "continent_en": "North America",
+      "city": "Detroit",
+      "city_en": "Detroit",
+      "genre": "detroit",
+      "verified": false,
+      "id": "throw",
+      "title": "Throw",
+      "artist": "Paperclip People",
+      "year": 1994,
+      "label": "Open / Planet E",
+      "era": "era-2",
+      "bpm": 126,
+      "camelot_key": "7A",
+      "energy": 8,
+      "gear": [],
+      "gear_en": [],
+      "construction": "Selon le Metro Times, un « jam épique parfaitement construit » à partir d'un groove d'une demi-mesure, avec un usage nouveau de l'échantillon et un filtrage qui deviendra une base de la French Touch.",
+      "construction_en": "According to Metro Times, a \"perfectly constructed epic jam\" built from a half-bar groove, with an innovative use of a sample and filtering that soon became a staple of French house.",
+      "producer_origins": "Paperclip People est un alias de Carl Craig, qui fonde Planet E en 1991.",
+      "producer_origins_en": "Paperclip People is an alias of Carl Craig, who founded Planet E in 1991.",
+      "club_sociology": "Le Metro Times souligne que le disque plaît autant aux DJs house qu'aux DJs techno et ouvre à Craig de nombreuses commandes de remix.",
+      "club_sociology_en": "Metro Times notes the record appealed equally to house and techno DJs and opened many remix doors for Craig.",
+      "queer_ballroom_axis": "Pas d'axe queer explicite.",
+      "queer_ballroom_axis_en": "No explicit queer axis.",
+      "archive_ref": {
+        "note": "Metro Times, « Five records that changed techno ».",
+        "note_en": "Metro Times, \"Five records that changed techno\"."
+      },
+      "why_this_record": "Le pont le plus net entre la techno de Detroit et la house filtrée des années 1990.",
+      "why_this_record_en": "The clearest bridge between Detroit techno and the filtered house of the 1990s.",
+      "tags": [
+        "filter",
+        "sample",
+        "deep",
+        "us"
+      ],
+      "youtube": [
+        "gAHkgTrHgwk"
+      ],
+      "references": [
+        "https://www.metrotimes.com/arts/five-records-that-changed-techno-2170826/",
+        "https://en.wikipedia.org/wiki/Carl_Craig"
+      ],
+      "verify": [
+        "Empreinte et catalogue : « Planet E-Open » selon le Metro Times, à confirmer",
+        "Échantillon utilisé (source non identifiée ici)",
+        "Influence sur la French Touch : affirmation du Metro Times, à recouper",
+        "BPM, clé Camelot et énergie : valeurs éditoriales estimées, à mesurer sur le pressage original"
+      ]
+    },
+    {
+      "country": "USA",
+      "country_en": "USA",
+      "continent": "Amérique du Nord",
+      "continent_en": "North America",
+      "city": "Detroit",
+      "city_en": "Detroit",
+      "genre": "detroit",
+      "verified": false,
+      "id": "k-hand-project-5",
+      "title": "Project 5 EP",
+      "artist": "K-HAND",
+      "year": 1997,
+      "label": "Acacia Records",
+      "catalog": "AR033",
+      "release_date": "1997-07",
+      "era": "era-2",
+      "bpm": 124,
+      "camelot_key": "6A",
+      "energy": 8,
+      "gear": [
+        "Boîte à rythmes MPC (selon RA)",
+        "Échantillons vocaux"
+      ],
+      "gear_en": [
+        "MPC drum machine (per RA)",
+        "Vocal samples"
+      ],
+      "construction": "Quatre titres sans nom (A1, A2, B1, B2). Resident Advisor décrit des rythmes MPC épais et chaloupés, des voix découpées, une A1 romantique (rééditée plus tard sous le titre Candle Lights) et une B1 qui retravaille des voix de Meshell Ndegeocello (« Who Is He And What Is He To You », 1996).",
+      "construction_en": "Four untitled tracks (A1, A2, B1, B2). Resident Advisor describes fat, swinging MPC beats and chopped vocals, a romantic A1 (later reissued as Candle Lights) and a B1 reworking vocals from Meshell Ndegeocello's \"Who Is He And What Is He To You\" (1996).",
+      "producer_origins": "Kelli Hand (1964-2021), DJ et productrice de Detroit, fonde Acacia Records en 1990, d'abord nommé UK House Records puis rebaptisé d'après une rue de Detroit où elle a vécu. Autodidacte, résidente du Club Zippers grâce à Ken Collier, elle sort aussi sur Warp et sur !K7.",
+      "producer_origins_en": "Kelli Hand (1964–2021), Detroit DJ and producer, founded Acacia Records in 1990, first named UK House Records and then renamed after a Detroit street she had lived on. Self-taught, a resident at Club Zippers thanks to Ken Collier, she also released on Warp and !K7.",
+      "club_sociology": "Selon RA, Hand distribue les 100 premiers promos à Londres en 1997, en tournée avec Underground Resistance. Repressé en 2014, l'EP est son disque le plus vendu et reste joué. En 2017, le conseil municipal de Detroit la nomme « First Lady of Detroit ».",
+      "club_sociology_en": "According to RA, Hand handed out the first 100 promos in London in 1997 while touring with Underground Resistance. Repressed in 2014, the EP is her best-selling record and is still played. In 2017 Detroit City Council named her \"First Lady of Detroit\".",
+      "queer_ballroom_axis": "Hand se forme au Paradise Garage, où elle va chaque week-end : elle cite Larry Levan, Grace Jones, Sylvester et Loleatta Holloway. RA la place plus près du jack de Chicago et de New York que de la house jazzy de Detroit.",
+      "queer_ballroom_axis_en": "Hand learned at the Paradise Garage, where she went every weekend: she cites Larry Levan, Grace Jones, Sylvester and Loleatta Holloway. RA places her closer to Chicago and New York jack than to Detroit's jazzy house.",
+      "archive_ref": {
+        "note": "Resident Advisor, « Rewind: K-HAND - Project 5 EP » (Matt Unicomb, 2019) ; Bandcamp Daily, « Lifetime Achievement: Kelli \"K-HAND\" Hand » (2021).",
+        "note_en": "Resident Advisor, \"Rewind: K-HAND - Project 5 EP\" (Matt Unicomb, 2019); Bandcamp Daily, \"Lifetime Achievement: Kelli \"K-HAND\" Hand\" (2021)."
+      },
+      "why_this_record": "Une productrice qui fonde son label, édite plus de 70 disques et relie le Paradise Garage à Detroit : la « First Lady of Detroit » mérite une fiche entière.",
+      "why_this_record_en": "A producer who founded her own label, released more than 70 records and linked the Paradise Garage to Detroit: the \"First Lady of Detroit\" deserves a full entry.",
+      "tags": [
+        "diy",
+        "sample",
+        "us",
+        "roots"
+      ],
+      "youtube": [
+        "ajNH4fle3rU"
+      ],
+      "references": [
+        "https://ra.co/reviews/23569",
+        "https://daily.bandcamp.com/lifetime-achievement/lifetime-achievement-k-hand-list",
+        "https://en.wikipedia.org/wiki/Kelli_Hand",
+        "https://ra.co/news/75766"
+      ],
+      "verify": [
+        "Année 1997 citée par la liste Instagram et par RA ; la liste Instagram cite aussi « Remember When » (Acacia, 1995), non retrouvé",
+        "BPM, clé Camelot et énergie : valeurs éditoriales estimées, à mesurer sur le pressage original"
+      ]
     }
   ]
 }
