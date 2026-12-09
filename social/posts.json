@@ -192,9 +192,12 @@
         "#synth",
         "#analog"
       ],
-      "status": "approved",
+      "status": "published",
       "not_before": "2026-12-09",
-      "approved_note": "lot 1 validé par Vovotte le 27/11/2026"
+      "approved_note": "lot 1 validé par Vovotte le 27/11/2026",
+      "published_at": "2026-12-09T21:05:47.661Z",
+      "ig_media_id": "17997460584095849",
+      "permalink": "https://www.instagram.com/p/DgvgRnrERcM/"
     },
     {
       "n": 8,
