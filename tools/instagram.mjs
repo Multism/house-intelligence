@@ -206,7 +206,7 @@ function recordPost(t, q = queued(t.id)) {
   const hook = q?.hook || firstSentence(f(t, "why_this_record"));
   const slides = [
     cover({ n: q?.n, kicker: f(g, "name") || t.genre, title: short(t.title), sub: t.artist, year: q?.year || t.year, hook, ghost: String(t.bpm),
-      badges: [["BPM", t.bpm], [W.key, t.camelot_key], [W.energy, `${t.energy}/10`], [W.city, short(t.city)]],
+      badges: [["BPM", t.bpm], [W.key, t.camelot_key], [W.energy, `${t.energy}/10`], [W.city, short(f(t, "city"))]],
       meta: [short(t.label), gear.join(" · ")].filter(Boolean).join("  ·  ") }),
     textSlide(`${f(e, "name")} · ${f(g, "name")}`, W.why, f(t, "why_this_record")),
     textSlide(W.gearK, W.built, f(t, "construction"), gear.length ? `<div class="chips">${gear.map((x) => `<span class="chip">${esc(x)}</span>`).join("")}</div>` : ""),
