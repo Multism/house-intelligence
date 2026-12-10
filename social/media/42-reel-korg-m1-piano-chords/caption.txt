@@ -1,0 +1,11 @@
+Korg M1 · Piano chords · 122 BPM
+
+One bar, sixteen steps, four lines: kick, piano, bass, closed hat. First the full pattern, then each line on its own.
+
+The M1 is built on 16-bit samples: 100 multisounds and 44 drum and percussion sounds. It plays up to 16 notes at once and has its own eight-track sequencer.
+
+Sound: a browser emulation of the machine, not a recording of it.
+
+🔗 house-intelligence.pages.dev
+
+#korgm1 #korg #synthesizer #workstation #househistory #fourtothefloor #sequencer #drummachines

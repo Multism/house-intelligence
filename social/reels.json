@@ -200,5 +200,392 @@
    "Shuffle (nombre de niveaux) : passage du manuel non lu, non affiché",
    "Confirmé : 15 voix numériques, réglage Level par voix (manuel), sons non accordables (One Two Testing, fév. 1985), grille de points (One Two Testing), tap write sur un clic de rim shot (manuel), charlestons fermée et ouverte impossibles en même temps (manuel)"
   ]
+ },
+ {
+  "slug": "sp-1200-sampled-groove",
+  "machine": "E-mu SP-1200",
+  "year": 1987,
+  "style": "Sampled groove",
+  "bpm": 118,
+  "engine": "sp1200",
+  "lanes": [
+   {
+    "k": "kick",
+    "name": "Kick",
+    "p": "x.....x...x.....",
+    "txt": "Kick on 1, the 'and' of 2, and 3. The SP-1200 samples in 12 bits at 26 kHz."
+   },
+   {
+    "k": "snare",
+    "name": "Snare",
+    "p": "....x.......x...",
+    "txt": "Snare on 2 and 4. Eight pads, each with a fader above it that can set its level."
+   },
+   {
+    "k": "ch",
+    "name": "Hat",
+    "p": "x.x.x.x.x.x.x.x.",
+    "txt": "Hat on the 8ths. A fader can also set tuning or decay for a sound, one or the other."
+   },
+   {
+    "k": "stab",
+    "name": "Sample",
+    "p": "..x....x..x.....",
+    "txt": "A sampled stab. Total memory: 10 seconds, split into four banks of 2.5 seconds.",
+    "notes": [
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "status": "draft",
+  "references": [
+   "https://www.muzines.co.uk/articles/e-mu-sp1200/2517"
+  ],
+  "checked": "2026-12-10",
+  "verify": [
+   "Confirmé (David Mellor, Sound On Sound, oct. 1987) : 26 kHz, 12 bits, 10 secondes en tranches de 2,5 s par banque, huit pads avec un fader au-dessus, fader réglant le niveau, ou décroissance ou accord au choix pour chaque son",
+   "Année 1987 : banc d'essai SOS d'octobre 1987 ; date de sortie exacte non trouvée",
+   "Swing de la SP-1200 : non décrit dans le banc d'essai lu, non affiché",
+   "Son : passe-bas à 12,5 kHz pour évoquer la fréquence d'échantillonnage, émulation sans échantillons d'origine"
+  ]
+ },
+ {
+  "slug": "mpc60-swing",
+  "machine": "Akai MPC60",
+  "year": 1988,
+  "style": "Swing",
+  "bpm": 120,
+  "engine": "mpc60",
+  "swing": 62,
+  "lanes": [
+   {
+    "k": "kick",
+    "name": "Kick",
+    "p": "x...x...x...x...",
+    "txt": "Kick on every beat. The MPC60 has 16 rubber pads, sensitive to velocity and pressure."
+   },
+   {
+    "k": "clap",
+    "name": "Clap",
+    "p": "....x.......x...",
+    "txt": "Clap on 2 and 4. The MPC60 quantises as you record: what you play lands on the grid."
+   },
+   {
+    "k": "ch",
+    "name": "Hat",
+    "p": "xxxxxxxxxxxxxxxx",
+    "txt": "Hats on the 16ths, swung. Shuffle runs from 50% (straight) to 75%. Here: 62%."
+   },
+   {
+    "k": "conga",
+    "name": "Conga",
+    "p": "..x..x.x..x..xx.",
+    "txt": "Hold Timing Correct and a pad: note repeat retriggers it at the current resolution."
+   }
+  ],
+  "status": "draft",
+  "references": [
+   "https://www.muzines.co.uk/articles/akai-mpc60/1079"
+  ],
+  "checked": "2026-12-10",
+  "verify": [
+   "Confirmé (Music Technology, avril 1988) : 16 pads sensibles à la vélocité et à la pression, quantisation à l'enregistrement, shuffle de 50 % (droit) à 75 % (66 % = sensation de triolet), note repeat en tenant Timing Correct, 12 bits à 40 kHz, 16 voix, conçu avec Roger Linn",
+   "Année 1988 : banc d'essai d'avril 1988 ; date de sortie exacte non trouvée"
+  ]
+ },
+ {
+  "slug": "juno-106-chord-stabs",
+  "machine": "Roland Juno-106",
+  "year": 1984,
+  "style": "Chord stabs",
+  "bpm": 122,
+  "engine": "juno",
+  "lanes": [
+   {
+    "k": "kick",
+    "name": "Kick",
+    "p": "x...x...x...x...",
+    "txt": "A plain kick to hold the floor. The Juno-106 has no drums: it is a six-voice synth."
+   },
+   {
+    "k": "chord",
+    "name": "Chords",
+    "p": "..x...x...x...x.",
+    "txt": "Minor-seventh chords on the off-beats. Six voices, one digitally controlled oscillator each.",
+    "chord": [
+     0,
+     3,
+     7,
+     10
+    ],
+    "notes": [
+     0,
+     0,
+     9,
+     0,
+     0,
+     0,
+     9,
+     0,
+     0,
+     0,
+     9,
+     0,
+     0,
+     0,
+     7,
+     0
+    ]
+   },
+   {
+    "k": "synbass",
+    "name": "Bass",
+    "p": "x..x..x...x..x..",
+    "txt": "Bass from the same synth, lower: each DCO has three ranges, 16', 8' and 4'.",
+    "notes": [
+     9,
+     0,
+     0,
+     9,
+     0,
+     0,
+     9,
+     0,
+     0,
+     0,
+     7,
+     0,
+     0,
+     9,
+     0,
+     0
+    ]
+   },
+   {
+    "k": "ch",
+    "name": "Closed hat",
+    "p": "xx.xxx.xxx.xxx.x",
+    "txt": "Behind the chords, the Juno's built-in chorus: two settings, I and II, or off."
+   }
+  ],
+  "status": "draft",
+  "references": [
+   "https://support.roland.com/hc/en-us/articles/201966419-Juno-106-Technical-Specifications",
+   "https://www.muzines.co.uk/articles/roland-juno-106-polysynth/7858"
+  ],
+  "checked": "2026-12-10",
+  "verify": [
+   "Confirmé : six voix, années de production 1984-1985, chorus OFF / I / II (fiche technique Roland) ; un DCO par voix (six DCO hérités des Juno-6 et 60), tessitures 16', 8', 4', 128 sons, MIDI (Electronics & Music Maker, mai 1984)",
+   "Pente du filtre (24 dB) : absente des sources lues, non affichée"
+  ]
+ },
+ {
+  "slug": "sh-101-step-bass",
+  "machine": "Roland SH-101",
+  "year": 1982,
+  "style": "Step bass",
+  "bpm": 123,
+  "engine": "sh101",
+  "lanes": [
+   {
+    "k": "kick",
+    "name": "Kick",
+    "p": "x...x...x...x...",
+    "txt": "Kick on every beat. The SH-101 is a monophonic synth: one note at a time."
+   },
+   {
+    "k": "synbass",
+    "name": "Sequence",
+    "p": "x.xx.xx.x.xx.x.x",
+    "txt": "A step sequence: press Load, play the notes on the keys, press Play. Up to 100 steps.",
+    "notes": [
+     0,
+     0,
+     0,
+     12,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     7,
+     0,
+     0,
+     10,
+     0,
+     12
+    ]
+   },
+   {
+    "k": "clap",
+    "name": "Clap",
+    "p": "....x.......x...",
+    "txt": "Clap on 2 and 4. On the 101, a rest is entered by tapping the key transpose button."
+   },
+   {
+    "k": "oh",
+    "name": "Open hat",
+    "p": "..x...x...x...x.",
+    "txt": "Open hat on the off-beats. The 101's sequence can be shifted in key while it plays."
+   }
+  ],
+  "status": "draft",
+  "references": [
+   "https://www.muzines.co.uk/articles/roland-sh-101/4776",
+   "https://support.roland.com/hc/en-us/articles/201921519-SH-101-Technical-Specifications"
+  ],
+  "checked": "2026-12-10",
+  "verify": [
+   "Confirmé : synthé monophonique, séquenceur de 100 pas maximum, boutons Load et Play, arpégiateur Up / U&D / Down, piles x 6 (fiche technique Roland, production 1982-1988) ; saisie des notes au clavier après Load, silences par le bouton de transposition, transposition pendant la lecture, pas d'édition (One Two Testing, déc. 1983)"
+  ]
+ },
+ {
+  "slug": "korg-m1-piano-chords",
+  "machine": "Korg M1",
+  "year": 1988,
+  "style": "Piano chords",
+  "bpm": 122,
+  "engine": "m1",
+  "lanes": [
+   {
+    "k": "kick",
+    "name": "Kick",
+    "p": "x...x...x...x...",
+    "txt": "Kick on every beat. The M1 carries 44 drum and percussion sounds, 16-bit samples."
+   },
+   {
+    "k": "piano",
+    "name": "Piano",
+    "p": "..x...x...x...xx",
+    "txt": "Piano chords on the off-beats. 'Piano 16' is one of the M1's factory Programs.",
+    "chord": [
+     0,
+     4,
+     7,
+     11
+    ],
+    "root": 48,
+    "notes": [
+     0,
+     0,
+     5,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     0,
+     7,
+     7
+    ]
+   },
+   {
+    "k": "synbass",
+    "name": "Bass",
+    "p": "x.x..xx.x.x..x..",
+    "txt": "Bass on the off-beats. The M1 plays up to 16 notes, from 100 sampled multisounds.",
+    "notes": [
+     5,
+     0,
+     5,
+     0,
+     0,
+     5,
+     7,
+     0,
+     5,
+     0,
+     5,
+     0,
+     0,
+     7,
+     0,
+     0
+    ]
+   },
+   {
+    "k": "ch",
+    "name": "Closed hat",
+    "p": "xxxxxxxxxxxxxxxx",
+    "txt": "Hats on the 16ths. All four lines could sit in the M1's own eight-track sequencer."
+   }
+  ],
+  "status": "draft",
+  "references": [
+   "https://www.muzines.co.uk/articles/korg-m1/1122"
+  ],
+  "checked": "2026-12-10",
+  "verify": [
+   "Confirmé (Music Technology, juil. 1988) : 44 sons de batterie et percussion en PCM 16 bits, 100 multisounds, 16 notes de polyphonie (un oscillateur par Program), séquenceur huit pistes, Program d'usine « Piano 16 » (01)",
+   "Polyphonie réduite à 8 notes avec deux oscillateurs : implicite dans le banc d'essai, non affiché",
+   "Année 1988 : banc d'essai de juillet 1988 ; date de sortie exacte non trouvée"
+  ]
+ },
+ {
+  "slug": "tr-606-accent",
+  "machine": "Roland TR-606",
+  "year": 1981,
+  "style": "Accent",
+  "bpm": 126,
+  "engine": "606",
+  "lanes": [
+   {
+    "k": "kick",
+    "name": "Kick",
+    "p": "x...x...x...x...",
+    "txt": "Kick on every beat. Analogue: two oscillators through a resonant twin-T filter."
+   },
+   {
+    "k": "snare",
+    "name": "Snare",
+    "p": "....x.......x...",
+    "txt": "Snare on 2 and 4. Seven voices: kick, snare, two toms, cymbal, open and closed hat."
+   },
+   {
+    "k": "ch",
+    "name": "Closed hat",
+    "p": "xxxxxxxxxxxxxxxx",
+    "txt": "Closed hat on the 16ths. Press a step button and the sound plays on that step."
+   },
+   {
+    "k": "acc",
+    "name": "Accent",
+    "p": "x.x.x.x.x.x.x.x.",
+    "txt": "Accent has its own track: the marked steps hit harder than the others."
+   }
+  ],
+  "status": "draft",
+  "references": [
+   "https://www.muzines.co.uk/articles/roland-tr606/3696",
+   "https://articles.roland.com/?p=10196",
+   "https://www.sweetwater.com/sweetcare/articles/roland-tr-606-technical-specifications/"
+  ],
+  "checked": "2026-12-10",
+  "verify": [
+   "Année 1981 : non confirmée par une source d'époque (premier banc d'essai lu : Electronics & Music Maker, fév. 1982) ; l'article Roland dit seulement que la 606 est la sœur du TB-303 de 1981",
+   "Confirmé : sept sons (E&MM fév. 1982), grosse caisse à deux oscillateurs et filtre twin-T résonant (article Roland), piste d'accent AC sur le sélecteur de pistes (E&MM et fiche technique), pas de 1 à 16, 32 rythmes",
+   "Cymbale à six oscillateurs sinusoïdaux selon l'article Roland : non recoupé, non affiché"
+  ]
  }
 ]

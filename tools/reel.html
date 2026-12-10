@@ -74,7 +74,7 @@ window.frame=(t,q)=>{render(t);return cv.toDataURL('image/jpeg',q||0.9)};
 // ---------- audio (adapted from the site's Pulse engine) ----------
 window.audio=async()=>{
  const SR=44100,ac=new OfflineAudioContext(2,Math.ceil((DUR+1)*SR),SR);
- const comp=ac.createDynamicsCompressor();comp.threshold.value=-14;comp.ratio.value=4;const master=ac.createGain();master.gain.value=0.8;comp.connect(master).connect(ac.destination);
+ const comp=ac.createDynamicsCompressor();comp.threshold.value=-14;comp.ratio.value=4;const master=ac.createGain();master.gain.value=0.8;comp.connect(master);if(R.engine==='sp1200'){const lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=12500;master.connect(lp).connect(ac.destination)}else master.connect(ac.destination);
  const nb=ac.createBuffer(1,SR,SR),d=nb.getChannelData(0);for(let i=0;i<SR;i++)d[i]=Math.random()*2-1;
  const env=(gn,t,p,dec)=>{gn.gain.setValueAtTime(0.0001,t);gn.gain.exponentialRampToValueAtTime(p,t+0.003);gn.gain.exponentialRampToValueAtTime(0.0001,t+dec)};
  const out=v=>{const x=ac.createGain();x.gain.value=v;x.connect(comp);return x};
@@ -88,16 +88,40 @@ window.audio=async()=>{
  const rim=(t,v)=>{const o=ac.createOscillator(),f=ac.createBiquadFilter(),gn=ac.createGain();o.type='triangle';o.frequency.value=1700;f.type='highpass';f.frequency.value=900;env(gn,t,0.45,0.03);o.connect(f).connect(gn).connect(out(v));o.start(t);o.stop(t+0.05)};
  let ohG=null;const choke=t=>{if(ohG){ohG.gain.cancelScheduledValues(t);ohG.gain.setValueAtTime(0.0001,t);ohG=null}};
  const cowbell=(t,v)=>{const f=ac.createBiquadFilter(),gn=ac.createGain();f.type='bandpass';f.frequency.value=2640;f.Q.value=1.5;env(gn,t,0.22,0.25);[540,800].forEach(fr=>{const o=ac.createOscillator();o.type='square';o.frequency.value=fr;o.connect(f);o.start(t);o.stop(t+0.3)});f.connect(gn).connect(out(v))};
+ const snare=(t,v,tone)=>{const o=ac.createOscillator(),og=ac.createGain();o.type='triangle';o.frequency.setValueAtTime(tone||220,t);o.frequency.exponentialRampToValueAtTime((tone||220)*0.8,t+0.05);env(og,t,0.45,0.08);o.connect(og).connect(out(v));o.start(t);o.stop(t+0.1);
+  const n=ac.createBufferSource(),f=ac.createBiquadFilter(),gn=ac.createGain();n.buffer=nb;f.type='highpass';f.frequency.value=1800;env(gn,t,0.42,0.16);n.connect(f).connect(gn).connect(out(v));n.start(t);n.stop(t+0.2)};
+ const kickS=(t,v)=>{const o=ac.createOscillator(),gn=ac.createGain();o.frequency.setValueAtTime(140,t);o.frequency.exponentialRampToValueAtTime(50,t+0.09);env(gn,t,1,0.38);o.connect(gn).connect(out(v));o.start(t);o.stop(t+0.4);
+  const n=ac.createBufferSource(),ng=ac.createGain(),f=ac.createBiquadFilter();n.buffer=nb;f.type='bandpass';f.frequency.value=1800;env(ng,t,0.25,0.02);n.connect(f).connect(ng).connect(out(v));n.start(t);n.stop(t+0.04)};
+ const kick606=(t,v)=>{const o=ac.createOscillator(),gn=ac.createGain();o.frequency.setValueAtTime(95,t);o.frequency.exponentialRampToValueAtTime(58,t+0.04);env(gn,t,1,0.22);o.connect(gn).connect(out(v));o.start(t);o.stop(t+0.25)};
+ const conga=(t,v)=>{const o=ac.createOscillator(),gn=ac.createGain();o.frequency.setValueAtTime(420,t);o.frequency.exponentialRampToValueAtTime(330,t+0.05);env(gn,t,0.5,0.16);o.connect(gn).connect(out(v));o.start(t);o.stop(t+0.18)};
+ const mtof=m=>440*Math.pow(2,(m-69)/12);
+ // synth note: saw (+ optional square/sub), lowpass with envelope; ch = chorus (two detuned copies)
+ const synth=(t,m,dur,v,o)=>{const gn=ac.createGain(),f=ac.createBiquadFilter();f.type='lowpass';f.Q.value=o.q||2;f.frequency.setValueAtTime(o.cut0||3000,t);f.frequency.exponentialRampToValueAtTime(o.cut1||400,t+(o.fdec||0.25));
+  gn.gain.setValueAtTime(0.0001,t);gn.gain.exponentialRampToValueAtTime(o.vol||0.2,t+(o.att||0.004));gn.gain.setValueAtTime(o.vol||0.2,t+dur*0.8);gn.gain.exponentialRampToValueAtTime(0.0001,t+dur+(o.rel||0.05));
+  const dets=o.ch?[-7,7]:[0];for(const d of dets){for(const w of(o.waves||['sawtooth'])){const x=ac.createOscillator();x.type=w;x.frequency.value=mtof(m);x.detune.value=d;x.connect(f);x.start(t);x.stop(t+dur+0.1)}}
+  if(o.sub){const x=ac.createOscillator();x.type='square';x.frequency.value=mtof(m-12);const sg=ac.createGain();sg.gain.value=0.5;x.connect(sg).connect(f);x.start(t);x.stop(t+dur+0.1)}
+  f.connect(gn).connect(out(v))};
+ const piano=(t,m,v)=>{for(const[h,a]of[[1,0.5],[2,0.22],[3,0.1],[4,0.05]]){const x=ac.createOscillator(),gn=ac.createGain();x.type='sine';x.frequency.value=mtof(m)*h*(1+0.0008*h);env(gn,t,a*0.22,0.9/h+0.25);x.connect(gn).connect(out(v));x.start(t);x.stop(t+1.3)}};
+ const SYN={juno:{chord:{ch:1,waves:['sawtooth','square'],cut0:2600,cut1:900,fdec:0.3,vol:0.07},bass:{ch:0,waves:['sawtooth'],sub:1,cut0:900,cut1:250,vol:0.2}},
+  sh101:{bass:{waves:['sawtooth','square'],sub:1,q:6,cut0:2400,cut1:220,fdec:0.18,vol:0.2}},
+  m1:{bass:{waves:['sine','triangle'],cut0:1400,cut1:600,vol:0.33,att:0.002}}};
+ const swing=R.swing?((R.swing/100)*2-1)*STEP:0;
  // 303 voice
  const ao=ac.createOscillator();ao.type='sawtooth';const af=ac.createBiquadFilter();af.type='lowpass';af.Q.value=14;af.frequency.value=200;const aa=ac.createGain();aa.gain.value=0;const ag=ac.createGain();ao.connect(af).connect(aa).connect(ag).connect(comp);ao.start(0);
  const ln=k=>R.lanes.find(l=>l.k===k);
  let t0=0.05;
  for(const s of SEG){
   for(let b=0;b<s.bars;b++)for(let i=0;i<16;i++){
-   const t=t0+s.start+b*BAR+i*STEP;
-   const vol=k=>{if(s.t!=='lane')return 1;const f=R.lanes[s.i].k;if(R.engine==='303'&&['bass','acc','sld'].includes(f)&&['bass','acc','sld'].includes(k))return 1;return f===k?1:0.12};
-   for(const l of R.lanes){if(l.p[i]!=='x')continue;const v=vol(l.k);
-    if(l.k==='kick')(R.engine==='808'?kick808:R.engine==='707'?kick707:kick909)(t,v);
+   const t=t0+s.start+b*BAR+i*STEP+(i%2?swing:0);
+   const vol=k=>{if(s.t!=='lane')return 1;const f=R.lanes[s.i].k;if(R.engine==='303'&&['bass','acc','sld'].includes(f)&&['bass','acc','sld'].includes(k))return 1;if(f==='acc'&&R.engine!=='303')return 1;return f===k?1:0.12};
+   const accent=R.engine==='606'&&ln('acc')&&ln('acc').p[i]!=='x'?0.55:1;
+   for(const l of R.lanes){if(l.p[i]!=='x')continue;const v=vol(l.k)*accent;
+    if(l.k==='kick')(R.engine==='808'?kick808:R.engine==='707'?kick707:R.engine==='606'?kick606:['909','303'].includes(R.engine)?kick909:kickS)(t,v);
+    if(l.k==='snare')snare(t,v,R.engine==='606'?260:200);
+    if(l.k==='conga')conga(t,v);
+    if(l.k==='stab')synth(t,(l.notes?l.notes[i]:0)+60,STEP*1.6,v,{waves:['sawtooth','square'],ch:1,cut0:3200,cut1:500,fdec:0.15,vol:0.12});
+    if(l.k==='chord'||l.k==='piano'){const len=l.len||2;for(const iv of l.chord)(l.k==='piano'?(m=>piano(t,m,v)):(m=>synth(t,m,STEP*len,v,SYN[R.engine].chord)))((l.notes?l.notes[i]:0)+(l.root||48)+iv)}
+    if(l.k==='synbass'){let len=1;while(len<16&&l.p[(i+len)%16]==='-')len++;synth(t,(l.notes?l.notes[i]:0)+(l.root||36),STEP*len*0.85,v,SYN[R.engine].bass)}
     if(l.k==='rim')rim(t,v);
     if(R.engine==='707'&&l.k==='ch')choke(t);
     if(l.k==='clap')clap(t,v,R.engine==='808');

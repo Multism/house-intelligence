@@ -1,0 +1,11 @@
+E-mu SP-1200 · Sampled groove · 118 BPM
+
+One bar, sixteen steps, four lines: kick, snare, hat, a sampled stab. First the full pattern, then each line on its own.
+
+The SP-1200 samples in 12 bits at 26 kHz. Its memory holds 10 seconds in all, split into four banks of 2.5 seconds. Eight pads, each with a fader above it: level, or tuning, or decay.
+
+Sound: a browser emulation of the machine, not a recording of it.
+
+🔗 house-intelligence.pages.dev
+
+#sp1200 #emusystems #drummachine #emu #sampler #12bit #samplingculture #househistory #drumprogramming #fourtothefloor
