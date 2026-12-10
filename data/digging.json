@@ -215,6 +215,96 @@
       "references": [
         "https://en.wikipedia.org/wiki/Carl_Craig"
       ]
+    },
+    {
+      "name": "Stereo Productions",
+      "city": "Espagne",
+      "city_en": "Spain",
+      "desc": "Label de DJ Chus ; il publie sa compilation mixée « Amplified (The Iberican Sound Of Stereo Productions) » en 2003.",
+      "desc_en": "DJ Chus's label; it released his mix compilation \"Amplified (The Iberican Sound Of Stereo Productions)\" in 2003.",
+      "references": [
+        "https://www.discogs.com/release/494556-DJ-Chus-Amplified-The-Iberican-Sound-Of-Stereo-Productions"
+      ],
+      "verify": [
+        "Fondateur ou propriétaire du label : déduit des disques, non lu dans une source dédiée"
+      ]
+    },
+    {
+      "name": "Tribal Spain Recordings",
+      "city": "Espagne",
+      "city_en": "Spain",
+      "desc": "La série de maxis de Jesse Garcia devenue label.",
+      "desc_en": "Jesse Garcia's 12-inch series turned label.",
+      "references": [
+        "https://www.discogs.com/release/417868-Jesse-Garcia-Tribal-Spain-Vol-6"
+      ]
+    },
+    {
+      "name": "Vendetta Records",
+      "city": "Espagne",
+      "city_en": "Spain",
+      "desc": "Label espagnol ; il publie « Tribal Spain #3 » de Jesse Garcia en 2003.",
+      "desc_en": "Spanish label; it released Jesse Garcia's \"Tribal Spain #3\" in 2003.",
+      "references": [
+        "https://www.discogs.com/release/184103-Jesse-Garcia-Tribal-Spain-3"
+      ]
+    },
+    {
+      "name": "Congos Records",
+      "city": "France",
+      "city_en": "France",
+      "desc": "Label français d'Antoine Clamaran.",
+      "desc_en": "Antoine Clamaran's French label.",
+      "references": [
+        "https://www.discogs.com/release/109015-Antoine-Clamaran-Rituel"
+      ],
+      "verify": [
+        "Fondateur ou propriétaire du label : déduit des disques, non lu dans une source dédiée"
+      ]
+    },
+    {
+      "name": "Fatal Music",
+      "city": "Pays-Bas",
+      "city_en": "Netherlands",
+      "desc": "Label néerlandais.",
+      "desc_en": "Dutch label.",
+      "references": [
+        "https://www.discogs.com/release/2178035-Jaimy-Touch-It-Dream-Catcher"
+      ]
+    },
+    {
+      "name": "Clubbin' Records",
+      "city": "Italie",
+      "city_en": "Italy",
+      "desc": "Label italien.",
+      "desc_en": "Italian label.",
+      "references": [
+        "https://www.discogs.com/release/533504-Mats-Mats-Tribal-EP-Vol2"
+      ]
+    },
+    {
+      "name": "Sheeva Records",
+      "city": "Italie",
+      "city_en": "Italy",
+      "desc": "Label italien.",
+      "desc_en": "Italian label.",
+      "references": [
+        "https://www.discogs.com/release/309575-DJ-PirrA-Tribal-Path"
+      ]
+    },
+    {
+      "name": "Twisted",
+      "city": "New York",
+      "city_en": "New York",
+      "desc": "Label lié à Twisted America, celui de « Music Is the Answer ».",
+      "desc_en": "Label linked to Twisted America, home of \"Music Is the Answer\".",
+      "references": [
+        "https://www.discogs.com/release/316602-Superchumbo-Featuring-Celeda-Dirtyfilthy",
+        "https://www.discogs.com/release/58038-Superchumbo-Irresistible"
+      ],
+      "verify": [
+        "Lien exact entre Twisted et Twisted America (même structure ou sous-label) à documenter"
+      ]
     }
   ],
   "artists": [
@@ -433,6 +523,31 @@
       ],
       "verify": [
         "Lorne, Lynell et Lance Burden sont parfois associés au groupe"
+      ]
+    },
+    {
+      "name": "Chus & Ceballos",
+      "type": "collaboration",
+      "members": [
+        "DJ Chus",
+        "Pablo Ceballos"
+      ],
+      "references": [
+        "https://www.discogs.com/release/190650-Chus-Ceballos-Echoes-From-Doruma"
+      ]
+    },
+    {
+      "name": "Superchumbo",
+      "real_name": "Tom Stephan",
+      "references": [
+        "https://www.discogs.com/release/58038-Superchumbo-Irresistible"
+      ]
+    },
+    {
+      "name": "Mat's",
+      "real_name": "Stefano Mattara",
+      "references": [
+        "https://www.discogs.com/release/533504-Mats-Mats-Tribal-EP-Vol2"
       ]
     }
   ],
@@ -664,6 +779,219 @@
       ],
       "verify": [
         "Catalogue MS-12 relevé sur un repressage « Transmat Classics » des années 1990, à confirmer pour l'original"
+      ]
+    },
+    {
+      "id": "echoes-from-doruma",
+      "artist": "Chus & Ceballos",
+      "title": "Echoes From Doruma",
+      "label": "Stereo Productions",
+      "catalog": "SP013",
+      "year": 2003,
+      "release_date": "2003-04",
+      "format": "12\"",
+      "scene": "euro-tribal",
+      "tracks": [
+        "Echoes From Doruma (Chus & Ceballos Original Stereo Mix)",
+        "Echoes From Doruma (Colors & Legaz Balearic Remix)",
+        "Echoes From Doruma (Echoes-A-Pella)"
+      ],
+      "note": "Production DJ Chus et Pablo Ceballos ; voix parlée de Derek Conyer. Le label se présente comme le « son ibérique ».",
+      "note_en": "Produced by DJ Chus and Pablo Ceballos; spoken word by Derek Conyer. The label billed itself as the \"Iberican sound\".",
+      "references": [
+        "https://www.discogs.com/release/190650-Chus-Ceballos-Echoes-From-Doruma",
+        "https://www.discogs.com/release/494556-DJ-Chus-Amplified-The-Iberican-Sound-Of-Stereo-Productions"
+      ]
+    },
+    {
+      "id": "low-frequencies",
+      "artist": "Chus & Ceballos vs. Richie Santana",
+      "title": "Low Frequencies (Part 1)",
+      "label": "Stereo Productions",
+      "catalog": "SP024A",
+      "year": 2004,
+      "release_date": "2004-10",
+      "format": "12\"",
+      "scene": "euro-tribal",
+      "tracks": [
+        "Low Frequencies (Original Stereo Mix)",
+        "Low Frequencies (D-Formation Remix)",
+        "Low Frequencies (Accapella)"
+      ],
+      "note": "Rencontre du duo madrilène et de Richie Santana, DJ new-yorkais.",
+      "note_en": "The Spanish duo meets New York DJ Richie Santana.",
+      "references": [
+        "https://www.discogs.com/release/337903-Chus-Ceballos-vs-Richie-Santana-Low-Frequencies-Part-1"
+      ],
+      "verify": [
+        "Ville d'origine du duo (Madrid) et origine new-yorkaise de Richie Santana : non lues dans une source consultée"
+      ]
+    },
+    {
+      "id": "tribal-spain-3",
+      "artist": "Jesse Garcia",
+      "title": "Tribal Spain #3",
+      "label": "Vendetta Records",
+      "catalog": "VENMX 439",
+      "year": 2003,
+      "release_date": "2003-03-15",
+      "format": "12\"",
+      "scene": "euro-tribal",
+      "tracks": [
+        "Ibiza (Out Of Africa Mix)",
+        "Madrid (feat. Gerard)",
+        "Madrid (Accapella)"
+      ],
+      "note": "Troisième volume de la série « Tribal Spain », qui deviendra ensuite un label.",
+      "note_en": "Third volume of the \"Tribal Spain\" series, which later became a label.",
+      "references": [
+        "https://www.discogs.com/release/184103-Jesse-Garcia-Tribal-Spain-3"
+      ]
+    },
+    {
+      "id": "talkin-about-house",
+      "artist": "Jesse Garcia",
+      "title": "Tribal Spain Vol. 6",
+      "label": "Tribal Spain Recordings",
+      "catalog": "N-TRMX 24",
+      "year": 2005,
+      "release_date": "2005-03-12",
+      "format": "12\"",
+      "scene": "euro-tribal",
+      "tracks": [
+        "Talkin' About House",
+        "Lanzarote"
+      ],
+      "note": "Face A : « Talkin' About House ».",
+      "note_en": "A-side: \"Talkin' About House\".",
+      "references": [
+        "https://www.discogs.com/release/417868-Jesse-Garcia-Tribal-Spain-Vol-6"
+      ]
+    },
+    {
+      "id": "true-housemusic",
+      "artist": "Dub Deluxe",
+      "title": "True Housemusic",
+      "label": "Tribal Spain Recordings",
+      "catalog": "N-TRMX 34",
+      "year": 2005,
+      "release_date": "2005-11-21",
+      "format": "12\"",
+      "scene": "euro-tribal",
+      "tracks": [
+        "True Housemusic (Jesse Garcia Tribal Spain Remix)",
+        "True Housemusic (Reloaded Tribal Club Mix)"
+      ],
+      "note": "Les deux versions citées dans la liste Instagram sont sur ce maxi.",
+      "note_en": "Both versions named in the Instagram list are on this 12-inch.",
+      "references": [
+        "https://www.discogs.com/release/575186-Dub-Deluxe-True-Housemusic"
+      ]
+    },
+    {
+      "id": "clamaran-rituel",
+      "artist": "Antoine Clamaran",
+      "title": "Rituel",
+      "label": "Congos Records",
+      "catalog": "Congos 002",
+      "year": 2002,
+      "format": "12\"",
+      "scene": "euro-tribal",
+      "tracks": [
+        "Zumba é",
+        "Easy",
+        "Feel The Drum"
+      ],
+      "note": "Écrit par Antoine Clamaran et Laurent Pautrat ; le versant français du tribal.",
+      "note_en": "Written by Antoine Clamaran and Laurent Pautrat; the French side of tribal.",
+      "references": [
+        "https://www.discogs.com/release/109015-Antoine-Clamaran-Rituel"
+      ]
+    },
+    {
+      "id": "jaimy-touch-it",
+      "artist": "Jaimy",
+      "title": "Touch It / Dream Catcher",
+      "label": "Fatal Music",
+      "catalog": "FM 005",
+      "year": 2005,
+      "format": "12\"",
+      "scene": "euro-tribal",
+      "tracks": [
+        "Touch It",
+        "Dream Catcher"
+      ],
+      "note": "Tribal néerlandais : deux titres de la liste Instagram sur le même maxi.",
+      "note_en": "Dutch tribal: two tracks from the Instagram list on the same 12-inch.",
+      "references": [
+        "https://www.discogs.com/release/2178035-Jaimy-Touch-It-Dream-Catcher"
+      ],
+      "verify": [
+        "Catalogue lu dans la gravure du sillon, faute de numéro imprimé (note Discogs)"
+      ]
+    },
+    {
+      "id": "mats-tribal-ep-2",
+      "artist": "Mat's",
+      "title": "Mat's Tribal EP Vol.2",
+      "label": "Clubbin' Records",
+      "catalog": "CLUBBIN 060",
+      "year": 2003,
+      "format": "12\"",
+      "scene": "euro-tribal",
+      "tracks": [
+        "Esta Es Loca",
+        "Drum Land",
+        "Como La Coca",
+        "Bonus Beat"
+      ],
+      "note": "Produit par Stefano « Mat's » Mattara, en Italie.",
+      "note_en": "Produced by Stefano \"Mat's\" Mattara, in Italy.",
+      "references": [
+        "https://www.discogs.com/release/533504-Mats-Mats-Tribal-EP-Vol2"
+      ]
+    },
+    {
+      "id": "pirra-tribal-path",
+      "artist": "DJ PirrA",
+      "title": "Tribal Path",
+      "label": "Sheeva Records",
+      "catalog": "VU 111",
+      "year": 2004,
+      "format": "12\"",
+      "scene": "euro-tribal",
+      "tracks": [
+        "Tribal Path (Original Mix)",
+        "Tribal Path (Adam Freemer Mix)"
+      ],
+      "note": "Maxi italien, remixé par Adam Freemer.",
+      "note_en": "Italian 12-inch, remixed by Adam Freemer.",
+      "references": [
+        "https://www.discogs.com/release/309575-DJ-PirrA-Tribal-Path"
+      ]
+    },
+    {
+      "id": "superchumbo-dirtyfilthy",
+      "artist": "Superchumbo feat. Celeda",
+      "title": "Dirtyfilthy",
+      "label": "Twisted",
+      "catalog": "CHUMPRO1",
+      "year": 2004,
+      "release_date": "2004-08-23",
+      "format": "12\"",
+      "scene": "euro-tribal",
+      "tracks": [
+        "Dirtyfilthy (feat. Celeda)",
+        "Thisbeatis (Stephan Grondin's X-Union Mix)"
+      ],
+      "note": "Superchumbo est Tom Stephan. Celeda, déjà sur « Music Is the Answer » de Danny Tenaglia, relie ce tribal des années 2000 aux clubs new-yorkais.",
+      "note_en": "Superchumbo is Tom Stephan. Celeda, already on Danny Tenaglia's \"Music Is the Answer\", links this 2000s tribal to the New York clubs.",
+      "references": [
+        "https://www.discogs.com/release/316602-Superchumbo-Featuring-Celeda-Dirtyfilthy",
+        "https://www.discogs.com/release/58038-Superchumbo-Irresistible"
+      ],
+      "verify": [
+        "Promo britannique ; date et numéro du pressage commercial à confirmer"
       ]
     }
   ]
