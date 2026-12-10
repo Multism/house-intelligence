@@ -814,10 +814,13 @@
       "kind": "reel",
       "reel": "tr-909-four-to-the-floor",
       "machine": "tr-909",
-      "status": "approved",
+      "status": "published",
       "not_before": "2026-12-10",
       "note": "Premier reel machines, juste après le carrousel TR-909 (9/12). Validé → publié au créneau du vendredi 11/12 ; la suite de la file glisse d'un créneau (dernier post le 8/2/2027).",
-      "approved": "2026-12-05"
+      "approved": "2026-12-05",
+      "published_at": "2026-12-10T06:29:05.772Z",
+      "ig_media_id": "17905286451415005",
+      "permalink": "https://www.instagram.com/reel/Dgwgsa6BMqG/"
     }
   ]
 }
