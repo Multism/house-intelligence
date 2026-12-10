@@ -418,7 +418,8 @@
         "gypsy-woman",
         "show-me-love",
         "mighty-real",
-        "vogue"
+        "vogue",
+        "willi-ninja-hot"
       ],
       "sources": [
         "paris-is-burning"
@@ -444,18 +445,18 @@
     },
     "tribal": {
       "name": "Tribal House NYC",
-      "years": "1995–2002",
+      "years": "1993–2002",
       "x": 850,
       "y": 320,
       "label": "below",
-      "summary": "Toms en cascade, percussions roulantes et remixes de divas pour les grands clubs gays de Manhattan (Twilo, Roxy) et les circuit parties. Danny Tenaglia et Victor Calderone en sont les architectes.",
+      "summary": "Toms en cascade, percussions roulantes et remixes de divas pour les grands clubs gays de Manhattan (Sound Factory, Twilo, Roxy) et les circuit parties. Le son se forme en 1993-1994 autour de Todd Terry (House Of Gypsies), des Masters At Work et du label Tribal America (Junior Vasquez, Danny Tenaglia) ; Tenaglia et Victor Calderone le portent jusqu'au début des années 2000.",
       "genres": [
         "tribal-nyc"
       ],
       "machines": [
         "tr-909"
       ],
-      "summary_en": "Cascading toms, rolling percussion and diva remixes for Manhattan's big gay clubs (Twilo, Roxy) and the circuit parties. Danny Tenaglia and Victor Calderone were its architects."
+      "summary_en": "Cascading toms, rolling percussion and diva remixes for Manhattan's big gay clubs (Sound Factory, Twilo, Roxy) and the circuit parties. The sound took shape in 1993-1994 around Todd Terry (House Of Gypsies), Masters At Work and the Tribal America label (Junior Vasquez, Danny Tenaglia); Tenaglia and Victor Calderone carried it into the early 2000s."
     },
     "deep": {
       "name": "Deep House (Mr. Fingers)",
