@@ -821,6 +821,141 @@
       "published_at": "2026-12-10T06:29:05.772Z",
       "ig_media_id": "17905286451415005",
       "permalink": "https://www.instagram.com/reel/Dgwgsa6BMqG/"
+    },
+    {
+      "n": 36,
+      "slug": "reel-sp-1200-sampled-groove",
+      "kind": "reel",
+      "reel": "sp-1200-sampled-groove",
+      "machine": "sp-1200",
+      "status": "draft",
+      "not_before": "2026-12-18",
+      "hashtags": [
+        "#emu",
+        "#sampler",
+        "#12bit",
+        "#samplingculture"
+      ],
+      "note": "File hebdomadaire de reels machines (créneau du vendredi). Brouillon : vidéo et légende à valider par Vovotte ; à la validation, décaler les not_before des posts suivants d'un créneau."
+    },
+    {
+      "n": 37,
+      "slug": "reel-tr-707-rim-shot-groove",
+      "kind": "reel",
+      "reel": "tr-707-rim-shot-groove",
+      "machine": "tr-707",
+      "status": "draft",
+      "not_before": "2026-12-25",
+      "hashtags": [
+        "#tr707",
+        "#roland"
+      ],
+      "note": "File hebdomadaire de reels machines (créneau du vendredi). Brouillon : vidéo et légende à valider par Vovotte ; à la validation, décaler les not_before des posts suivants d'un créneau."
+    },
+    {
+      "n": 38,
+      "slug": "reel-juno-106-chord-stabs",
+      "kind": "reel",
+      "reel": "juno-106-chord-stabs",
+      "machine": "juno-106",
+      "status": "draft",
+      "not_before": "2027-01-01",
+      "hashtags": [
+        "#juno106",
+        "#roland",
+        "#polysynth",
+        "#vintagesynth"
+      ],
+      "note": "File hebdomadaire de reels machines (créneau du vendredi). Brouillon : vidéo et légende à valider par Vovotte ; à la validation, décaler les not_before des posts suivants d'un créneau."
+    },
+    {
+      "n": 39,
+      "slug": "reel-tr-808-jack",
+      "kind": "reel",
+      "reel": "tr-808-jack",
+      "machine": "tr-808",
+      "status": "draft",
+      "not_before": "2027-01-08",
+      "hashtags": [
+        "#tr808",
+        "#roland"
+      ],
+      "note": "File hebdomadaire de reels machines (créneau du vendredi). Brouillon : vidéo et légende à valider par Vovotte ; à la validation, décaler les not_before des posts suivants d'un créneau."
+    },
+    {
+      "n": 40,
+      "slug": "reel-sh-101-step-bass",
+      "kind": "reel",
+      "reel": "sh-101-step-bass",
+      "machine": "sh-101",
+      "status": "draft",
+      "not_before": "2027-01-15",
+      "hashtags": [
+        "#sh101",
+        "#roland",
+        "#monosynth",
+        "#basssynth"
+      ],
+      "note": "File hebdomadaire de reels machines (créneau du vendredi). Brouillon : vidéo et légende à valider par Vovotte ; à la validation, décaler les not_before des posts suivants d'un créneau."
+    },
+    {
+      "n": 41,
+      "slug": "reel-mpc60-swing",
+      "kind": "reel",
+      "reel": "mpc60-swing",
+      "machine": "mpc60",
+      "status": "draft",
+      "not_before": "2027-01-22",
+      "hashtags": [
+        "#akai",
+        "#rogerlinn",
+        "#swing"
+      ],
+      "note": "File hebdomadaire de reels machines (créneau du vendredi). Brouillon : vidéo et légende à valider par Vovotte ; à la validation, décaler les not_before des posts suivants d'un créneau."
+    },
+    {
+      "n": 42,
+      "slug": "reel-korg-m1-piano-chords",
+      "kind": "reel",
+      "reel": "korg-m1-piano-chords",
+      "machine": "korg-m1",
+      "status": "draft",
+      "not_before": "2027-01-29",
+      "hashtags": [
+        "#korg",
+        "#workstation"
+      ],
+      "note": "File hebdomadaire de reels machines (créneau du vendredi). Brouillon : vidéo et légende à valider par Vovotte ; à la validation, décaler les not_before des posts suivants d'un créneau."
+    },
+    {
+      "n": 43,
+      "slug": "reel-tr-606-accent",
+      "kind": "reel",
+      "reel": "tr-606-accent",
+      "machine": "tr-606",
+      "status": "draft",
+      "not_before": "2027-02-05",
+      "hashtags": [
+        "#tr606",
+        "#roland",
+        "#drumatix"
+      ],
+      "note": "File hebdomadaire de reels machines (créneau du vendredi). Brouillon : vidéo et légende à valider par Vovotte ; à la validation, décaler les not_before des posts suivants d'un créneau."
+    },
+    {
+      "n": 44,
+      "slug": "reel-tb-303-acid-line",
+      "kind": "reel",
+      "reel": "tb-303-acid-line",
+      "machine": "tb-303",
+      "status": "draft",
+      "not_before": "2027-02-12",
+      "hashtags": [
+        "#tb303",
+        "#roland",
+        "#acidhouse"
+      ],
+      "note": "File hebdomadaire de reels machines (créneau du vendredi). Brouillon : vidéo et légende à valider par Vovotte ; à la validation, décaler les not_before des posts suivants d'un créneau."
     }
   ]
 }

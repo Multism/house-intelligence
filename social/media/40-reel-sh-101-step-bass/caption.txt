@@ -1,0 +1,11 @@
+Roland SH-101 · Step bass · 123 BPM
+
+One bar, sixteen steps, four lines: kick, sequence, clap, open hat. First the full pattern, then each line on its own.
+
+The SH-101 is a monophonic synth with a step sequencer of up to 100 steps: press Load, play the notes, press Play. A rest is a tap on the key transpose button, and the line can be shifted in key while it runs.
+
+Sound: a browser emulation of the machine, not a recording of it.
+
+🔗 house-intelligence.pages.dev
+
+#sh101 #roland #monosynth #basssynth #househistory #beatmaking #drumprogramming #fourtothefloor
