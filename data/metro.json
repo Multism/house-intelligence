@@ -131,6 +131,7 @@
       "stations": [
         "balearic",
         "italo",
+        "eurotribal",
         "french",
         "techhouse"
       ],
@@ -631,6 +632,23 @@
         "children"
       ],
       "summary_en": "Italian studios recycled Chicago house, piano and Mediterranean melody: Sueño Latino, Black Box, then Robert Miles's \"dream house\". A European jukebox sound, often built from samples."
+    },
+    "eurotribal": {
+      "name": "Tribal européen",
+      "name_en": "European tribal",
+      "years": "2002–2005",
+      "years_en": "2002–2005",
+      "x": 870,
+      "y": 60,
+      "label": "above",
+      "summary": "Au début des années 2000, le tribal new-yorkais se réinvente en Europe : Stereo Productions revendique un « son ibérique » à Madrid, la série Tribal Spain devient un label, Antoine Clamaran le porte à Paris et Mat's en Italie. Voix new-yorkaises et circuit international le relient à la station Tribal House NYC, comme Celeda, de « Music Is the Answer » à « Dirtyfilthy ».",
+      "summary_en": "In the early 2000s New York tribal reinvented itself in Europe: Stereo Productions claimed an \"Iberican sound\" in Madrid, the Tribal Spain series became a label, Antoine Clamaran carried it in Paris and Mat's in Italy. New York voices and the international circuit link it to the Tribal House NYC station, as Celeda did, from \"Music Is the Answer\" to \"Dirtyfilthy\".",
+      "genres": [
+        "euro-tribal"
+      ],
+      "links": [
+        "tribal"
+      ]
     },
     "trance": {
       "name": "Trance",

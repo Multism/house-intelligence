@@ -782,28 +782,6 @@
       ]
     },
     {
-      "id": "echoes-from-doruma",
-      "artist": "Chus & Ceballos",
-      "title": "Echoes From Doruma",
-      "label": "Stereo Productions",
-      "catalog": "SP013",
-      "year": 2003,
-      "release_date": "2003-04",
-      "format": "12\"",
-      "scene": "euro-tribal",
-      "tracks": [
-        "Echoes From Doruma (Chus & Ceballos Original Stereo Mix)",
-        "Echoes From Doruma (Colors & Legaz Balearic Remix)",
-        "Echoes From Doruma (Echoes-A-Pella)"
-      ],
-      "note": "Production DJ Chus et Pablo Ceballos ; voix parlée de Derek Conyer. Le label se présente comme le « son ibérique ».",
-      "note_en": "Produced by DJ Chus and Pablo Ceballos; spoken word by Derek Conyer. The label billed itself as the \"Iberican sound\".",
-      "references": [
-        "https://www.discogs.com/release/190650-Chus-Ceballos-Echoes-From-Doruma",
-        "https://www.discogs.com/release/494556-DJ-Chus-Amplified-The-Iberican-Sound-Of-Stereo-Productions"
-      ]
-    },
-    {
       "id": "low-frequencies",
       "artist": "Chus & Ceballos vs. Richie Santana",
       "title": "Low Frequencies (Part 1)",
@@ -825,27 +803,6 @@
       ],
       "verify": [
         "Ville d'origine du duo (Madrid) et origine new-yorkaise de Richie Santana : non lues dans une source consultée"
-      ]
-    },
-    {
-      "id": "tribal-spain-3",
-      "artist": "Jesse Garcia",
-      "title": "Tribal Spain #3",
-      "label": "Vendetta Records",
-      "catalog": "VENMX 439",
-      "year": 2003,
-      "release_date": "2003-03-15",
-      "format": "12\"",
-      "scene": "euro-tribal",
-      "tracks": [
-        "Ibiza (Out Of Africa Mix)",
-        "Madrid (feat. Gerard)",
-        "Madrid (Accapella)"
-      ],
-      "note": "Troisième volume de la série « Tribal Spain », qui deviendra ensuite un label.",
-      "note_en": "Third volume of the \"Tribal Spain\" series, which later became a label.",
-      "references": [
-        "https://www.discogs.com/release/184103-Jesse-Garcia-Tribal-Spain-3"
       ]
     },
     {
@@ -889,26 +846,6 @@
       ]
     },
     {
-      "id": "clamaran-rituel",
-      "artist": "Antoine Clamaran",
-      "title": "Rituel",
-      "label": "Congos Records",
-      "catalog": "Congos 002",
-      "year": 2002,
-      "format": "12\"",
-      "scene": "euro-tribal",
-      "tracks": [
-        "Zumba é",
-        "Easy",
-        "Feel The Drum"
-      ],
-      "note": "Écrit par Antoine Clamaran et Laurent Pautrat ; le versant français du tribal.",
-      "note_en": "Written by Antoine Clamaran and Laurent Pautrat; the French side of tribal.",
-      "references": [
-        "https://www.discogs.com/release/109015-Antoine-Clamaran-Rituel"
-      ]
-    },
-    {
       "id": "jaimy-touch-it",
       "artist": "Jaimy",
       "title": "Touch It / Dream Catcher",
@@ -931,27 +868,6 @@
       ]
     },
     {
-      "id": "mats-tribal-ep-2",
-      "artist": "Mat's",
-      "title": "Mat's Tribal EP Vol.2",
-      "label": "Clubbin' Records",
-      "catalog": "CLUBBIN 060",
-      "year": 2003,
-      "format": "12\"",
-      "scene": "euro-tribal",
-      "tracks": [
-        "Esta Es Loca",
-        "Drum Land",
-        "Como La Coca",
-        "Bonus Beat"
-      ],
-      "note": "Produit par Stefano « Mat's » Mattara, en Italie.",
-      "note_en": "Produced by Stefano \"Mat's\" Mattara, in Italy.",
-      "references": [
-        "https://www.discogs.com/release/533504-Mats-Mats-Tribal-EP-Vol2"
-      ]
-    },
-    {
       "id": "pirra-tribal-path",
       "artist": "DJ PirrA",
       "title": "Tribal Path",
@@ -968,30 +884,6 @@
       "note_en": "Italian 12-inch, remixed by Adam Freemer.",
       "references": [
         "https://www.discogs.com/release/309575-DJ-PirrA-Tribal-Path"
-      ]
-    },
-    {
-      "id": "superchumbo-dirtyfilthy",
-      "artist": "Superchumbo feat. Celeda",
-      "title": "Dirtyfilthy",
-      "label": "Twisted",
-      "catalog": "CHUMPRO1",
-      "year": 2004,
-      "release_date": "2004-08-23",
-      "format": "12\"",
-      "scene": "euro-tribal",
-      "tracks": [
-        "Dirtyfilthy (feat. Celeda)",
-        "Thisbeatis (Stephan Grondin's X-Union Mix)"
-      ],
-      "note": "Superchumbo est Tom Stephan. Celeda, déjà sur « Music Is the Answer » de Danny Tenaglia, relie ce tribal des années 2000 aux clubs new-yorkais.",
-      "note_en": "Superchumbo is Tom Stephan. Celeda, already on Danny Tenaglia's \"Music Is the Answer\", links this 2000s tribal to the New York clubs.",
-      "references": [
-        "https://www.discogs.com/release/316602-Superchumbo-Featuring-Celeda-Dirtyfilthy",
-        "https://www.discogs.com/release/58038-Superchumbo-Irresistible"
-      ],
-      "verify": [
-        "Promo britannique ; date et numéro du pressage commercial à confirmer"
       ]
     }
   ]
