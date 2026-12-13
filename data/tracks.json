@@ -530,6 +530,15 @@
       "place_en": "Canada",
       "desc": "Une house lente, cosmique ou bricolée, publiée par de petits labels tenus par les artistes eux-mêmes (Pacific Rhythm, NAFF, Peach Discs pour Ciel). Mood Hut, à Vancouver, a sa propre micro-scène.",
       "desc_en": "Slow, cosmic or homemade house, released by small artist-run labels (Pacific Rhythm, NAFF, Peach Discs for Ciel). Vancouver's Mood Hut has its own micro-scene."
+    },
+    {
+      "id": "euro-tribal",
+      "name": "Tribal européen",
+      "name_en": "European tribal",
+      "place": "Espagne, France, Italie, Pays-Bas",
+      "place_en": "Spain, France, Italy, Netherlands",
+      "desc": "Au début des années 2000, le tribal new-yorkais trouve une seconde vie en Europe : Stereo Productions et Tribal Spain en Espagne, Congos en France, des maxis italiens et néerlandais. Fiches légères dans Deep Digging, en attendant des fiches complètes vérifiées.",
+      "desc_en": "In the early 2000s New York tribal found a second life in Europe: Stereo Productions and Tribal Spain in Spain, Congos in France, Italian and Dutch 12-inches. Light entries in Deep Digging, pending fully verified records."
     }
   ],
   "tracks": [
