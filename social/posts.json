@@ -244,9 +244,12 @@
         "#househistory",
         "#vogue"
       ],
-      "status": "approved",
+      "status": "published",
       "not_before": "2026-12-14",
-      "approved_note": "lot 2 validé par Vovotte le 27/11/2026"
+      "approved_note": "lot 2 validé par Vovotte le 27/11/2026",
+      "published_at": "2026-12-14T17:02:10.956Z",
+      "ig_media_id": "18094457390257175",
+      "permalink": "https://www.instagram.com/p/Dg78XAsD0Oa/"
     },
     {
       "n": 10,
