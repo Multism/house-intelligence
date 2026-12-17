@@ -305,6 +305,53 @@
       "verify": [
         "Lien exact entre Twisted et Twisted America (même structure ou sous-label) à documenter"
       ]
+    },
+    {
+      "name": "Underground Construction",
+      "city": "Chicago",
+      "city_en": "Chicago",
+      "desc": "Label de hard house et de tech house de la banlieue de Chicago (Schiller Park, puis Elk Grove Village et Mount Prospect), dirigé par DJ Attack (Andy Adams) selon DJ Trajic. Maison mère : Strictly Hype Recordings ; sous-label Ghetto Series. Devenu UC Music en 1998, il cesse son activité en 2001.",
+      "desc_en": "Hard house and tech house label from suburban Chicago (Schiller Park, then Elk Grove Village and Mount Prospect), run by DJ Attack (Andy Adams) according to DJ Trajic. Parent company: Strictly Hype Recordings; sublabel Ghetto Series. Renamed UC Music in 1998, it stopped trading in 2001.",
+      "references": [
+        "https://www.discogs.com/label/893-Underground-Construction",
+        "https://factmag.com/2015/07/29/originators-chicago-hard-house-dj-trajic",
+        "https://musique-journal.fr/2020/05/18/lhistoire-secrete-de-la-hardhouse-heterosexuelle-et-latino/"
+      ],
+      "verify": [
+        "Date de fondation non confirmée (premières références UC-104 à UC-106 datées de 1993 sur Discogs)",
+        "Reprise du catalogue par Warlock Records en 2002 : rapportée par le profil Discogs, à recouper"
+      ]
+    },
+    {
+      "name": "Aqua Boogie Records",
+      "city": "Los Angeles",
+      "city_en": "Los Angeles",
+      "desc": "Label de Los Angeles (premier numéro AB 001 en 1994), cofondé par le DJ AJ Mora. Sur les pochettes, Richard « Humpty » Vission signe l'A&R ; AJ Mora, Javier Lugo et Tony B! la production exécutive.",
+      "desc_en": "Los Angeles label (first number AB 001 in 1994), co-founded by DJ AJ Mora. Sleeve credits list Richard \"Humpty\" Vission as A&R, and AJ Mora, Javier Lugo and Tony B! as executive producers.",
+      "references": [
+        "https://www.discogs.com/label/6828-Aqua-Boogie-Records",
+        "https://substation.one/members/aj-mora",
+        "https://www.discogs.com/master/816396-DJ-Funk-Getto-Style",
+        "https://musique-journal.fr/2020/05/18/lhistoire-secrete-de-la-hardhouse-heterosexuelle-et-latino/"
+      ],
+      "verify": [
+        "Autres cofondateurs et année de création à confirmer"
+      ]
+    },
+    {
+      "name": "Greedy Records",
+      "city": "Californie",
+      "city_en": "California",
+      "desc": "Label de hard house californien lancé en 1997 (GRD-001). Manuel « Mann-E » Echeverria et Carlos « DJ Work » Tobias en signent l'A&R et la production exécutive. Catalogue numérique disponible depuis janvier 2019.",
+      "desc_en": "Californian hard house label launched in 1997 (GRD-001). Manuel \"Mann-E\" Echeverria and Carlos \"DJ Work\" Tobias are credited with A&R and executive production. Digital catalogue available since January 2019.",
+      "references": [
+        "https://www.discogs.com/label/5680-Greedy-Records",
+        "https://www.discogs.com/release/146110-DJ-Work-DJ-Trajic-The-Mid-West-Coast-EP",
+        "https://musique-journal.fr/2020/05/18/lhistoire-secrete-de-la-hardhouse-heterosexuelle-et-latino/"
+      ],
+      "verify": [
+        "Ville exacte (Los Angeles selon Musique Journal ; Discogs dit seulement Californie)"
+      ]
     }
   ],
   "artists": [
@@ -548,6 +595,33 @@
       "real_name": "Stefano Mattara",
       "references": [
         "https://www.discogs.com/release/533504-Mats-Mats-Tribal-EP-Vol2"
+      ]
+    },
+    {
+      "name": "DJ Trajic",
+      "real_name": "Carlos Gomez",
+      "aliases": [
+        "Kool Kutt",
+        "La Raza"
+      ],
+      "references": [
+        "https://factmag.com/2015/07/29/originators-chicago-hard-house-dj-trajic",
+        "https://musique-journal.fr/2020/05/18/lhistoire-secrete-de-la-hardhouse-heterosexuelle-et-latino/",
+        "https://www.discogs.com/release/22483430-La-Raza-La-Raza-"
+      ]
+    },
+    {
+      "name": "DJ Attack",
+      "real_name": "Andy Adams",
+      "references": [
+        "https://factmag.com/2015/07/29/originators-chicago-hard-house-dj-trajic"
+      ]
+    },
+    {
+      "name": "DJ Work!",
+      "real_name": "Carlos Tobias",
+      "references": [
+        "https://www.discogs.com/master/207946-DJ-Work-Hocus-Pocus"
       ]
     }
   ],
@@ -885,6 +959,289 @@
       "references": [
         "https://www.discogs.com/release/309575-DJ-PirrA-Tribal-Path"
       ]
+    },
+    {
+      "id": "fast-eddie-no-vocals-necessary",
+      "artist": "Fast Eddie",
+      "title": "No Vocals Necessary Volume 1",
+      "label": "Underground Construction",
+      "catalog": "UC-106",
+      "year": 1993,
+      "format": "12\"",
+      "tracks": [
+        "Welcome 2 The Pleasure Dome (Acid Drop Mixx)",
+        "Welcome 2 The Pleasure Dome (Acid Bass Mixx)"
+      ],
+      "note": "Un pionnier de la house de Chicago chez Underground Construction dès 1993 : le label part de la house et de l'acid avant de durcir le ton.",
+      "note_en": "A Chicago house pioneer on Underground Construction as early as 1993: the label started from house and acid before getting harder.",
+      "references": [
+        "https://www.discogs.com/release/104592-Fast-Eddie-No-Vocals-Necessary-Volume-1"
+      ],
+      "scene": "us-hard-house"
+    },
+    {
+      "id": "dj-attack-skunk-traxx",
+      "artist": "DJ Attack / Gil The Gruv",
+      "title": "Skunk Traxx Volume One",
+      "label": "Underground Construction",
+      "catalog": "UC 109",
+      "year": 1994,
+      "format": "12\"",
+      "tracks": [
+        "Tribal House",
+        "Move Your Body",
+        "Flavour",
+        "Get Wicked"
+      ],
+      "note": "Le patron du label en producteur, avec Gil The Gruv. Fast Eddie pose sa voix sur « Flavour ».",
+      "note_en": "The label boss as producer, with Gil The Gruv. Fast Eddie provides vocals on \"Flavour\".",
+      "references": [
+        "https://www.discogs.com/release/191876-DJ-Attack-Gil-The-Gruv-Skunk-Traxx-Volume-One",
+        "https://factmag.com/2015/07/29/originators-chicago-hard-house-dj-trajic"
+      ],
+      "scene": "us-hard-house"
+    },
+    {
+      "id": "dj-trajic-soul-patrol",
+      "artist": "DJ Trajic",
+      "title": "Soul Patrol",
+      "label": "Underground Construction",
+      "catalog": "UC 112",
+      "year": 1994,
+      "format": "12\"",
+      "tracks": [
+        "Soul Patrol (Chain Gang Mix)",
+        "Soul Patrol (X-Mix)",
+        "Soul Patrol (Accapella)",
+        "Soul Patrol (DJ Trajic)",
+        "Soul Patrol (Soul Beats)"
+      ],
+      "note": "Le maxi qui attire l'attention de DJ Attack, selon DJ Trajic lui-même : un des premiers disques de hard house du label.",
+      "note_en": "The 12-inch that caught DJ Attack's attention, according to DJ Trajic himself: one of the label's first hard house records.",
+      "references": [
+        "https://www.discogs.com/release/514012-DJ-Trajic-Soul-Patrol",
+        "https://factmag.com/2015/07/29/originators-chicago-hard-house-dj-trajic"
+      ],
+      "verify": [
+        "« Premier disque de hard house » : attribution discutée, ne pas l'affirmer"
+      ],
+      "scene": "us-hard-house"
+    },
+    {
+      "id": "dj-trajic-show-me-your-face",
+      "artist": "DJ Trajic",
+      "title": "Show Me Your Face",
+      "label": "Underground Construction",
+      "catalog": "UC-130",
+      "year": 1995,
+      "format": "12\"",
+      "tracks": [
+        "Show Me Your Face (Bitch Mix)",
+        "Show Me Your Face (Shakee Mix)",
+        "Show Me Your Face (Trajic Beats)",
+        "Show Me Your Face (Another Mix)",
+        "Take Off Your Pants"
+      ],
+      "note": "Le « Bitch Mix » est le morceau que Musique Journal retient pour présenter DJ Trajic.",
+      "note_en": "The \"Bitch Mix\" is the track Musique Journal picks to introduce DJ Trajic.",
+      "references": [
+        "https://www.discogs.com/release/203608-DJ-Trajic-Show-Me-Your-Face",
+        "https://musique-journal.fr/2020/05/18/lhistoire-secrete-de-la-hardhouse-heterosexuelle-et-latino/"
+      ],
+      "scene": "us-hard-house"
+    },
+    {
+      "id": "sex-krazd-superstars-feelin-horney",
+      "artist": "Sex Kraz'd Superstars",
+      "title": "Feelin' Horney",
+      "label": "Underground Construction",
+      "catalog": "UC 207",
+      "year": 1996,
+      "format": "12\"",
+      "note": "Produit par DJ Trajic, mixé par DJ Attack, avec la voix d'Anastasia. Deux exemplaires sont conservés dans les archives de l'université Cornell (cotes SR-27630 et SR-27631). Remixes en 1997 (UC 246).",
+      "note_en": "Produced by DJ Trajic, mixed by DJ Attack, with vocals by Anastasia. Two copies are held in Cornell University's archives (call numbers SR-27630 and SR-27631). Remixes in 1997 (UC 246).",
+      "references": [
+        "https://www.discogs.com/master/289750",
+        "https://archives.library.cornell.edu/agents/corporate_entities/19987"
+      ],
+      "verify": [
+        "Identité d'Anastasia (voix) : aucune source consultée, ne rien présumer"
+      ],
+      "scene": "us-hard-house"
+    },
+    {
+      "id": "rosario-blakely-take-me-up",
+      "artist": "Ralphi Rosario feat. Donna Blakely",
+      "title": "Take Me Up (Gotta Get Up)",
+      "label": "Underground Construction",
+      "catalog": "UC275",
+      "year": 1997,
+      "format": "2×12\"",
+      "note": "Le titre du catalogue qui a le plus circulé : licencié en 1998 en Europe (Eternal, ZYX, Rise…). Donna Blakely en est la voix.",
+      "note_en": "The most widely circulated title in the catalogue: licensed across Europe in 1998 (Eternal, ZYX, Rise…). Donna Blakely is the vocalist.",
+      "references": [
+        "https://www.discogs.com/master/135498"
+      ],
+      "verify": [
+        "Rattachement à la hard house discutable : disque house vocal, gardé pour situer le label"
+      ],
+      "scene": "us-hard-house"
+    },
+    {
+      "id": "dj-deeon-720-the-turning",
+      "artist": "DJ Deeon",
+      "title": "\"720\" The Turning",
+      "label": "Underground Construction",
+      "catalog": "GS-005",
+      "year": 1996,
+      "format": "12\"",
+      "tracks": [
+        "Eraser",
+        "Unda Wata",
+        "Feel Me",
+        "Barcodez"
+      ],
+      "note": "Sorti dans la Ghetto Series, sous-label d'Underground Construction : la ghetto house et la hard house partagent les mêmes bacs.",
+      "note_en": "Released in the Ghetto Series, an Underground Construction sublabel: ghetto house and hard house shared the same record bins.",
+      "references": [
+        "https://www.discogs.com/release/225350-DJ-Deeon-720-The-Turning",
+        "https://www.discogs.com/label/893-Underground-Construction"
+      ],
+      "scene": "us-hard-house"
+    },
+    {
+      "id": "womina-wells-in-a-trance",
+      "artist": "Womina Wells",
+      "title": "In A Trance",
+      "label": "Aqua Boogie Records",
+      "catalog": "AB016",
+      "year": 1995,
+      "format": "12\"",
+      "tracks": [
+        "In A Trance (Tony B's Trance Mix)",
+        "In A Trance (Tony B's Diva Mix)",
+        "In A Trance (David's Bomb Mix)",
+        "In A Trance (AJ's Dome Mix)"
+      ],
+      "note": "Remixé par Tony B! et AJ Mora, deux piliers du label.",
+      "note_en": "Remixed by Tony B! and AJ Mora, two of the label's mainstays.",
+      "references": [
+        "https://www.discogs.com/master/816378-Womina-Wells-In-A-Trance"
+      ],
+      "verify": [
+        "Rôle exact de Womina Wells (voix, production) non crédité sur Discogs"
+      ],
+      "scene": "us-hard-house"
+    },
+    {
+      "id": "dj-funk-getto-style",
+      "artist": "DJ Funk",
+      "title": "Getto Style",
+      "label": "Aqua Boogie Records",
+      "catalog": "AB029",
+      "year": 1996,
+      "format": "12\"",
+      "tracks": [
+        "Work It (DJ Funk)",
+        "Playstation",
+        "Work That (Bitch)",
+        "Time Warp"
+      ],
+      "note": "Un des producteurs de la ghetto house de Chicago publié à Los Angeles : le lien direct entre les deux villes.",
+      "note_en": "One of Chicago's ghetto house producers released in Los Angeles: the direct link between the two cities.",
+      "references": [
+        "https://www.discogs.com/master/816396-DJ-Funk-Getto-Style"
+      ],
+      "scene": "us-hard-house"
+    },
+    {
+      "id": "dj-work-trajic-mid-west-coast",
+      "artist": "DJ Work! / DJ Trajic",
+      "title": "The Mid West Coast EP",
+      "label": "Greedy Records",
+      "catalog": "GRD-001",
+      "year": 1997,
+      "format": "12\"",
+      "tracks": [
+        "Control Your Body",
+        "Now Its Time To Show",
+        "Hip Hop Trajic Style",
+        "Control Your Body (Chronic Mix)"
+      ],
+      "note": "Premier numéro de Greedy, dont le titre dit tout : un DJ de Los Angeles et un DJ de Chicago face à face.",
+      "note_en": "Greedy's first release, and the title says it all: a Los Angeles DJ and a Chicago DJ side by side.",
+      "references": [
+        "https://www.discogs.com/release/146110-DJ-Work-DJ-Trajic-The-Mid-West-Coast-EP"
+      ],
+      "verify": [
+        "Ville de DJ Work! (Los Angeles) déduite du titre, à confirmer"
+      ],
+      "scene": "us-hard-house"
+    },
+    {
+      "id": "santoyo-el-lunar",
+      "artist": "Steve \"Spinnin\" Santoyo",
+      "title": "El Lunar",
+      "label": "Greedy Records",
+      "catalog": "GRD-002",
+      "year": 1997,
+      "format": "12\"",
+      "tracks": [
+        "El Lunar",
+        "I Won't Stop Luvin' You!",
+        "Hard To Let You Go..."
+      ],
+      "note": "Steve « Spinnin » Santoyo, présenté par Musique Journal comme né à Porto Rico.",
+      "note_en": "Steve \"Spinnin\" Santoyo, described by Musique Journal as born in Puerto Rico.",
+      "references": [
+        "https://www.discogs.com/master/2713388-Steve-Spinnin-Santoyo-El-Lunar",
+        "https://musique-journal.fr/2020/05/18/lhistoire-secrete-de-la-hardhouse-heterosexuelle-et-latino/"
+      ],
+      "verify": [
+        "Lieu de naissance rapporté par Musique Journal seulement (source secondaire)"
+      ],
+      "scene": "us-hard-house"
+    },
+    {
+      "id": "dj-work-hocus-pocus",
+      "artist": "DJ Work!",
+      "title": "Hocus Pocus",
+      "label": "Greedy Records",
+      "catalog": "GRD-006",
+      "year": 1997,
+      "format": "12\"",
+      "tracks": [
+        "Hocus Pocus",
+        "Sexy Tweaker"
+      ],
+      "note": "Le titre le plus réédité de Greedy : remixes en 1998 (GRD-017), nouvelle version en 1999. DJ Trajic est crédité à la programmation.",
+      "note_en": "Greedy's most reissued title: remixes in 1998 (GRD-017), a new version in 1999. DJ Trajic is credited with programming.",
+      "references": [
+        "https://www.discogs.com/master/207946-DJ-Work-Hocus-Pocus"
+      ],
+      "scene": "us-hard-house"
+    },
+    {
+      "id": "mark-v-poogie-bear-kings-of-rock",
+      "artist": "Mark V. & Poogie Bear",
+      "title": "The Kings Of Rock",
+      "label": "Greedy Records",
+      "catalog": "GRD-013",
+      "year": 1997,
+      "format": "12\"",
+      "tracks": [
+        "The Kings Of Rock (Chris Summer School Mix)",
+        "The Kings Of Rock (Poogie's Hard Rock Mix)",
+        "War",
+        "Rocking The Club"
+      ],
+      "note": "Avec « War », cité par DJ Trajic parmi les disques de la scène.",
+      "note_en": "Includes \"War\", cited by DJ Trajic among the scene's records.",
+      "references": [
+        "https://www.discogs.com/master/177938-Mark-V-Poogie-Bear-The-Kings-Of-Rock",
+        "https://factmag.com/2015/07/29/originators-chicago-hard-house-dj-trajic"
+      ],
+      "scene": "us-hard-house"
     }
   ]
 }

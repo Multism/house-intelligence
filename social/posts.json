@@ -244,15 +244,18 @@
         "#househistory",
         "#vogue"
       ],
-      "status": "approved",
+      "status": "published",
       "not_before": "2026-12-14",
-      "approved_note": "lot 2 validé par Vovotte le 27/11/2026"
+      "approved_note": "lot 2 validé par Vovotte le 27/11/2026",
+      "published_at": "2026-12-14T17:02:10.956Z",
+      "ig_media_id": "18094457390257175",
+      "permalink": "https://www.instagram.com/p/Dg78XAsD0Oa/"
     },
     {
       "n": 10,
       "slug": "tempo",
       "kind": "feature",
-      "status": "approved",
+      "status": "published",
       "kicker": "The Booth · Pulse",
       "color": "#ffe14d",
       "title": "113 · 122 · 132",
@@ -286,7 +289,10 @@
         "#beatmatching"
       ],
       "not_before": "2026-12-16",
-      "approved_note": "lot 2 validé par Vovotte le 27/11/2026"
+      "approved_note": "lot 2 validé par Vovotte le 27/11/2026",
+      "published_at": "2026-12-16T17:01:57.132Z",
+      "ig_media_id": "18187807258441360",
+      "permalink": "https://www.instagram.com/p/DhBF7yJDXXH/"
     },
     {
       "n": 11,

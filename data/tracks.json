@@ -550,6 +550,15 @@
       "place_en": "Spain, France, Italy, Netherlands",
       "desc": "Au début des années 2000, le tribal new-yorkais trouve une seconde vie en Europe : Stereo Productions et Tribal Spain en Espagne, Congos en France, des maxis italiens et néerlandais. Cinq disques en fiches complètes (station L5), les autres en fiches légères dans Deep Digging.",
       "desc_en": "In the early 2000s New York tribal found a second life in Europe: Stereo Productions and Tribal Spain in Spain, Congos in France, Italian and Dutch 12-inches. Five records with full entries (L5 station), the rest as light entries in Deep Digging."
+    },
+    {
+      "id": "us-hard-house",
+      "name": "Hard house américaine",
+      "name_en": "American hard house",
+      "place": "Chicago, Los Angeles",
+      "place_en": "Chicago, Los Angeles",
+      "desc": "Au milieu des années 1990, des DJs de Chicago et de Los Angeles durcissent la house : grosse caisse lourde, samples, montages pensés pour le DJ. Underground Construction (Chicago), Aqua Boogie et Greedy (Californie) en sont les portes d'entrée, à côté de la ghetto house. Une culture de l'efficacité et du plaisir collectif, portée en partie par des DJs latinos. Fiches légères dans Deep Digging, en attendant des fiches complètes vérifiées.",
+      "desc_en": "In the mid-1990s, DJs in Chicago and Los Angeles made house harder: heavy kick drums, samples, tracks built for DJs. Underground Construction (Chicago), Aqua Boogie and Greedy (California) are the entry points, alongside ghetto house. A culture of efficiency and collective pleasure, carried in part by Latino DJs. Light entries in Deep Digging, pending fully verified records."
     }
   ],
   "tracks": [
