@@ -133,6 +133,17 @@
       "style_en": "Cascading toms and percussion, long builds and divas: the cathedral of New York's big gay clubs."
     },
     {
+      "id": "euro-tribal",
+      "name": "Tribal européen",
+      "name_en": "European tribal",
+      "era": "era-2",
+      "color": "#c084fc",
+      "groove": "tribal",
+      "swing": 0.04,
+      "style": "Le tribal new-yorkais repris en Espagne, en France et en Italie : longues pistes de percussions, voix parlées et maxis pensés pour les DJs.",
+      "style_en": "New York tribal taken up in Spain, France and Italy: long percussion tracks, spoken voices and 12-inches built for DJs."
+    },
+    {
       "id": "french-touch",
       "name": "French Touch",
       "era": "era-2",
@@ -537,8 +548,8 @@
       "name_en": "European tribal",
       "place": "Espagne, France, Italie, Pays-Bas",
       "place_en": "Spain, France, Italy, Netherlands",
-      "desc": "Au début des années 2000, le tribal new-yorkais trouve une seconde vie en Europe : Stereo Productions et Tribal Spain en Espagne, Congos en France, des maxis italiens et néerlandais. Fiches légères dans Deep Digging, en attendant des fiches complètes vérifiées.",
-      "desc_en": "In the early 2000s New York tribal found a second life in Europe: Stereo Productions and Tribal Spain in Spain, Congos in France, Italian and Dutch 12-inches. Light entries in Deep Digging, pending fully verified records."
+      "desc": "Au début des années 2000, le tribal new-yorkais trouve une seconde vie en Europe : Stereo Productions et Tribal Spain en Espagne, Congos en France, des maxis italiens et néerlandais. Cinq disques en fiches complètes (station L5), les autres en fiches légères dans Deep Digging.",
+      "desc_en": "In the early 2000s New York tribal found a second life in Europe: Stereo Productions and Tribal Spain in Spain, Congos in France, Italian and Dutch 12-inches. Five records with full entries (L5 station), the rest as light entries in Deep Digging."
     },
     {
       "id": "us-hard-house",
@@ -11028,6 +11039,304 @@
         "Composition de Murk (Oscar Gaetan, Ralph Falcon) : à confirmer par une source consultée",
         "Crédit vocal : le disque est crédité « Willie Ninja », Wikipédia écrit « Willi Ninja »"
       ],
+      "verified": false
+    },
+    {
+      "id": "clamaran-rituel",
+      "title": "Rituel (Zumba é)",
+      "artist": "Antoine Clamaran",
+      "year": 2002,
+      "label": "Congos Records",
+      "catalog": "Congos 002",
+      "city": "Paris",
+      "country": "France",
+      "bpm": 127,
+      "camelot_key": "9A",
+      "energy": 8,
+      "gear": [
+        "Programmation"
+      ],
+      "gear_en": [
+        "Programming"
+      ],
+      "construction": "D'après la pochette et le minutage : trois titres aux noms explicites, « Zumba é », « Easy » et « Feel The Drum », de six à huit minutes chacun, sans voix créditée. L'écriture est partagée entre Antoine Clamaran et Laurent Pautrat.",
+      "construction_en": "From the sleeve and running times: three plainly named tracks, \"Zumba é\", \"Easy\" and \"Feel The Drum\", six to eight minutes each, with no credited vocal. Writing is shared between Antoine Clamaran and Laurent Pautrat.",
+      "producer_origins": "Antoine Clamaran, né en 1964 à Neuilly-sur-Seine, commence au début des années 1990 et fait équipe avec Laurent Pautrat dès 1992 (400 Hz). Le maxi est produit par Clap Productions, la structure du duo.",
+      "producer_origins_en": "Antoine Clamaran, born in 1964 in Neuilly-sur-Seine, started in the early 1990s and teamed up with Laurent Pautrat in 1992 (400 Hz). The 12-inch is produced by Clap Productions, the duo's company.",
+      "club_sociology": "Selon Wikipedia, Clamaran anime la Gay Tea Dance du dimanche au Palace, puis joue au Queen : à Paris, le tribal passe par les grandes nuits gays avant les disques.",
+      "club_sociology_en": "According to Wikipedia, Clamaran ran the Palace's Sunday Gay Tea Dance, then played Le Queen: in Paris, tribal went through the big gay nights before the records.",
+      "queer_ballroom_axis": "Lien documenté côté DJ (Gay Tea Dance du Palace, selon Wikipedia), pas côté disque. Aucun lien avec la ballroom.",
+      "queer_ballroom_axis_en": "Documented link on the DJ's side (the Palace's Gay Tea Dance, according to Wikipedia), not on the record's. No ballroom link.",
+      "why_this_record": "Le versant parisien du tribal, par un DJ formé aux tea dances gays du Palace.",
+      "why_this_record_en": "The Parisian side of tribal, by a DJ shaped by the Palace's gay tea dances.",
+      "tags": [
+        "tribal",
+        "france",
+        "2000s"
+      ],
+      "youtube": [
+        "Maq3ZP5rmvA"
+      ],
+      "references": [
+        "https://www.discogs.com/release/109015-Antoine-Clamaran-Rituel",
+        "https://en.wikipedia.org/wiki/Antoine_Clamaran"
+      ],
+      "verify": [
+        "Valeurs indicatives : BPM et tonalité estimés, non mesurés sur la version exacte",
+        "Date exacte de sortie (Discogs : 2002, sans mois)",
+        "Gay Tea Dance du Palace : rapportée par Wikipedia (qui cite la biographie IMO Records), non lue dans une source primaire",
+        "Analyse d'écoute à faire : la construction décrite ici s'appuie sur les crédits et le minutage du disque"
+      ],
+      "continent": "Europe",
+      "era": "era-2",
+      "genre": "euro-tribal",
+      "scene": "euro-tribal",
+      "archive_ref": {
+        "source": "decade-house-bleakman",
+        "note": "Les années 1990 dont ce tribal européen hérite.",
+        "note_en": "The 1990s that this European tribal inherits."
+      },
+      "verified": false
+    },
+    {
+      "id": "tribal-spain-3",
+      "title": "Tribal Spain #3 (Ibiza / Madrid)",
+      "artist": "Jesse Garcia",
+      "year": 2003,
+      "release_date": "2003-03-15",
+      "label": "Vendetta Records",
+      "catalog": "VENMX 439",
+      "city": "Catalogne",
+      "city_en": "Catalonia",
+      "country": "Espagne",
+      "bpm": 128,
+      "camelot_key": "8A",
+      "energy": 8,
+      "gear": [
+        "Programmation"
+      ],
+      "gear_en": [
+        "Programming"
+      ],
+      "construction": "D'après la pochette : face A « Ibiza (Out Of Africa Mix) », face B « Madrid » chanté par Gerard, suivi de son a cappella. Les deux titres nomment les deux pôles de la fête espagnole.",
+      "construction_en": "From the sleeve: A-side \"Ibiza (Out Of Africa Mix)\", B-side \"Madrid\" sung by Gerard, followed by its a cappella. The two titles name the two poles of Spanish nightlife.",
+      "producer_origins": "Jesse Garcia commence à mixer en 1987 et finit vice-champion de Catalogne au championnat DMC en 1990 (biographie NTS). Il devient ensuite directeur artistique de Tribal Spain et d'Electric Spain Recordings.",
+      "producer_origins_en": "Jesse Garcia started DJing in 1987 and was runner-up in the 1990 Catalonia DMC championship (NTS biography). He later became A&R for Tribal Spain and Electric Spain Recordings.",
+      "club_sociology": "« Tribal Spain » est d'abord une série de maxis chez Vendetta Records avant de devenir un label, Tribal Spain Recordings (volume 6 en 2005) : le mot « tribal » devient une marque espagnole.",
+      "club_sociology_en": "\"Tribal Spain\" began as a 12-inch series on Vendetta Records before becoming a label, Tribal Spain Recordings (volume 6 in 2005): the word \"tribal\" turned into a Spanish brand.",
+      "queer_ballroom_axis": "Aucun lien queer ou ballroom documenté pour ce disque dans les sources consultées.",
+      "queer_ballroom_axis_en": "No queer or ballroom link is documented for this record in the sources consulted.",
+      "why_this_record": "La série qui donne son nom au tribal espagnol, avant de devenir un label.",
+      "why_this_record_en": "The series that gave Spanish tribal its name, before it became a label.",
+      "tags": [
+        "tribal",
+        "spain",
+        "2000s"
+      ],
+      "youtube": [
+        "QB2287NjSsY",
+        "kamjlc-KF9U"
+      ],
+      "references": [
+        "https://www.discogs.com/release/184103-Jesse-Garcia-Tribal-Spain-3",
+        "https://www.discogs.com/release/417868-Jesse-Garcia-Tribal-Spain-Vol-6",
+        "https://www.nts.live/artists/238531-jesse-garcia"
+      ],
+      "verify": [
+        "Valeurs indicatives : BPM et tonalité estimés, non mesurés sur la version exacte",
+        "Ville : la biographie NTS situe Jesse Garcia en Catalogne sans nommer de ville ; ville du label Vendetta Records non confirmée",
+        "Identité du chanteur Gerard (crédité « featuring » seulement)",
+        "Analyse d'écoute à faire : la construction décrite ici s'appuie sur les crédits et le minutage du disque"
+      ],
+      "continent": "Europe",
+      "era": "era-2",
+      "genre": "euro-tribal",
+      "scene": "euro-tribal",
+      "archive_ref": {
+        "source": "decade-house-bleakman",
+        "note": "Les années 1990 dont ce tribal européen hérite.",
+        "note_en": "The 1990s that this European tribal inherits."
+      },
+      "verified": false
+    },
+    {
+      "id": "echoes-from-doruma",
+      "title": "Echoes From Doruma",
+      "artist": "Chus & Ceballos",
+      "year": 2003,
+      "release_date": "2003-04",
+      "label": "Stereo Productions",
+      "catalog": "SP013",
+      "city": "Madrid",
+      "country": "Espagne",
+      "bpm": 126,
+      "camelot_key": "8A",
+      "energy": 7,
+      "gear": [
+        "Programmation"
+      ],
+      "gear_en": [
+        "Programming"
+      ],
+      "construction": "D'après les crédits et le minutage : un mix original de près de onze minutes porté par une voix parlée de Derek Conyer, que le label isole aussi en « Echoes-A-Pella » de deux minutes. En face B, Colors & Legaz en signent une version « balearic », enregistrée à Palma de Majorque.",
+      "construction_en": "From the credits and running times: an original mix of nearly eleven minutes carried by Derek Conyer's spoken word, which the label also isolates as a two-minute \"Echoes-A-Pella\". On the B-side, Colors & Legaz deliver a \"balearic\" version recorded in Palma de Mallorca.",
+      "producer_origins": "DJ Chus (Jesús López Esteban, né à Madrid en 1971) mixe depuis l'adolescence ; il fonde Stereo Productions en 2001 avec le DJ et producteur Pablo Ceballos et le manager Carlos Caliço. Le disque est enregistré et masterisé aux Stereo Studios de Madrid.",
+      "producer_origins_en": "DJ Chus (Jesús López Esteban, born in Madrid in 1971) has DJed since his teens; he founded Stereo Productions in 2001 with DJ and producer Pablo Ceballos and manager Carlos Caliço. The record was recorded and mastered at Stereo Studios in Madrid.",
+      "club_sociology": "Stereo Productions se présente comme le « son ibérique » (une compilation du label s'intitule « The Iberican Sound Of Stereo Productions ») : Madrid revendique sa version du tribal, et le remix vient de Majorque.",
+      "club_sociology_en": "Stereo Productions billed itself as the \"Iberican sound\" (a label compilation is titled \"The Iberican Sound Of Stereo Productions\"): Madrid claimed its own version of tribal, and the remix came from Mallorca.",
+      "queer_ballroom_axis": "Aucun lien queer ou ballroom documenté pour ce disque dans les sources consultées.",
+      "queer_ballroom_axis_en": "No queer or ballroom link is documented for this record in the sources consulted.",
+      "why_this_record": "Le maxi qui pose le « son ibérique » de Stereo Productions : une voix parlée, des percussions et onze minutes de piste.",
+      "why_this_record_en": "The 12-inch that set out Stereo Productions' \"Iberican sound\": a spoken voice, percussion and eleven minutes of floor time.",
+      "tags": [
+        "tribal",
+        "spain",
+        "2000s"
+      ],
+      "youtube": [
+        "AUlNIt0LNPk",
+        "wTLbI5ywvC0"
+      ],
+      "references": [
+        "https://www.discogs.com/release/190650-Chus-Ceballos-Echoes-From-Doruma",
+        "https://en.wikipedia.org/wiki/DJ_Chus",
+        "https://www.discogs.com/release/494556-DJ-Chus-Amplified-The-Iberican-Sound-Of-Stereo-Productions"
+      ],
+      "verify": [
+        "Valeurs indicatives : BPM et tonalité estimés, non mesurés sur la version exacte",
+        "Analyse d'écoute à faire : la construction décrite ici s'appuie sur les crédits et le minutage du disque"
+      ],
+      "continent": "Europe",
+      "era": "era-2",
+      "genre": "euro-tribal",
+      "scene": "euro-tribal",
+      "archive_ref": {
+        "source": "decade-house-bleakman",
+        "note": "Les années 1990 dont ce tribal européen hérite.",
+        "note_en": "The 1990s that this European tribal inherits."
+      },
+      "verified": false
+    },
+    {
+      "id": "mats-tribal-ep-2",
+      "title": "Mat's Tribal EP Vol.2 (Esta Es Loca)",
+      "artist": "Mat's",
+      "year": 2003,
+      "label": "Clubbin' Records",
+      "catalog": "CLUBBIN 060",
+      "city": "Province de Padoue",
+      "city_en": "Province of Padua",
+      "country": "Italie",
+      "bpm": 128,
+      "camelot_key": "7A",
+      "energy": 8,
+      "gear": [
+        "Programmation"
+      ],
+      "gear_en": [
+        "Programming"
+      ],
+      "construction": "D'après la pochette : quatre titres courts (de quatre à six minutes et demie), « Esta Es Loca », « Drum Land », « Como La Coca » et un « Bonus Beat » : un format d'EP pour DJ plus que de morceaux chantés.",
+      "construction_en": "From the sleeve: four short tracks (four to six and a half minutes), \"Esta Es Loca\", \"Drum Land\", \"Como La Coca\" and a \"Bonus Beat\": an EP built for DJs rather than for songs.",
+      "producer_origins": "Stefano « Mat's » Mattara produit et écrit seul les quatre titres, enregistrés aux DM Studios, dans la province de Padoue (Vénétie). Les éditions sont gérées par 909 Music.",
+      "producer_origins_en": "Stefano \"Mat's\" Mattara produced and wrote all four tracks alone, at DM Studios in the province of Padua (Veneto). Publishing is handled by 909 Music.",
+      "club_sociology": "Lecture éditoriale : des titres en espagnol sur un maxi italien, deuxième volume d'une série, montrent un tribal européen qui circule entre la scène ibérique et les studios italiens.",
+      "club_sociology_en": "Editorial reading: Spanish titles on an Italian 12-inch, the second volume of a series, show a European tribal circulating between the Iberian scene and Italian studios.",
+      "queer_ballroom_axis": "Aucun lien queer ou ballroom documenté pour ce disque dans les sources consultées.",
+      "queer_ballroom_axis_en": "No queer or ballroom link is documented for this record in the sources consulted.",
+      "why_this_record": "Le tribal italien en format outil : quatre titres dont un « Bonus Beat » pour les DJs.",
+      "why_this_record_en": "Italian tribal as a DJ tool: four tracks, including a \"Bonus Beat\".",
+      "tags": [
+        "tribal",
+        "italy",
+        "2000s"
+      ],
+      "youtube": [
+        "bJY1-UN1p4E",
+        "zeGIwKGBR68"
+      ],
+      "references": [
+        "https://www.discogs.com/release/533504-Mats-Mats-Tribal-EP-Vol2"
+      ],
+      "verify": [
+        "Valeurs indicatives : BPM et tonalité estimés, non mesurés sur la version exacte",
+        "Date exacte de sortie (Discogs : 2003, sans mois)",
+        "Volume 1 de la série non consulté",
+        "Analyse d'écoute à faire : la construction décrite ici s'appuie sur les crédits et le minutage du disque"
+      ],
+      "continent": "Europe",
+      "era": "era-2",
+      "genre": "euro-tribal",
+      "scene": "euro-tribal",
+      "archive_ref": {
+        "source": "decade-house-bleakman",
+        "note": "Les années 1990 dont ce tribal européen hérite.",
+        "note_en": "The 1990s that this European tribal inherits."
+      },
+      "verified": false
+    },
+    {
+      "id": "superchumbo-dirtyfilthy",
+      "title": "Dirtyfilthy",
+      "artist": "Superchumbo feat. Celeda",
+      "year": 2004,
+      "release_date": "2004-08-23",
+      "label": "Twisted",
+      "catalog": "CHUMPRO1",
+      "city": "Londres",
+      "city_en": "London",
+      "country": "Royaume-Uni",
+      "bpm": 128,
+      "camelot_key": "5A",
+      "energy": 8,
+      "gear": [
+        "Programmation"
+      ],
+      "gear_en": [
+        "Programming"
+      ],
+      "construction": "D'après les crédits : face A, le morceau chanté par Celeda (près de neuf minutes), extrait de l'album « Wowie Zowie » alors à paraître ; face B, « Thisbeatis » remixé par Stephan Grondin, inédit de 2003. Un remix de Chus & Ceballos circule aussi, qui relie le disque au label madrilène.",
+      "construction_en": "From the credits: A-side, the track sung by Celeda (nearly nine minutes), taken from the then-forthcoming album \"Wowie Zowie\"; B-side, \"Thisbeatis\" remixed by Stephan Grondin, unreleased from 2003. A Chus & Ceballos remix also exists, linking the record to the Madrid label.",
+      "producer_origins": "Superchumbo est Tom Stephan, né en 1970 à Olean (État de New York) et installé à Londres depuis 1990 pour y étudier le cinéma. Sa biographie situe son son entre les after-hours new-yorkais et l'est de Londres.",
+      "producer_origins_en": "Superchumbo is Tom Stephan, born in 1970 in Olean, New York, and based in London since 1990, where he came to study film. His biography places his sound between New York after-hours and East London.",
+      "club_sociology": "Tom Stephan est résident des soirées Matinée à Barcelone et à Paris, de Rapido à Amsterdam et d'Alegria à New York, et joue au Black Party de New York et au White Party de Palm Springs (biographie Resident Advisor) : le disque circule sur le réseau des grandes soirées internationales.",
+      "club_sociology_en": "Tom Stephan held residencies at Matinée in Barcelona and Paris, Rapido in Amsterdam and Alegria in New York, and played New York's Black Party and Palm Springs' White Party (Resident Advisor biography): the record travelled the network of big international parties.",
+      "queer_ballroom_axis": "Celeda, artiste de la scène drag de Chicago et voix de « Music Is the Answer » de Danny Tenaglia (1998, no 36 au Royaume-Uni), relie ce tribal européen aux clubs new-yorkais. Les sources consultées ne précisent ni identité de genre ni pronoms : on s'en tient au nom de scène.",
+      "queer_ballroom_axis_en": "Celeda, a Chicago drag performer and the voice of Danny Tenaglia's \"Music Is the Answer\" (1998, UK no. 36), links this European tribal to the New York clubs. The sources consulted state neither gender identity nor pronouns: we keep to the stage name.",
+      "why_this_record": "Une voix drag de Chicago sur un tribal fait à Londres pour le circuit international.",
+      "why_this_record_en": "A Chicago drag voice on a London-made tribal record for the international circuit.",
+      "tags": [
+        "tribal",
+        "uk",
+        "2000s",
+        "queer"
+      ],
+      "youtube": [
+        "actyQJYD_pQ",
+        "jBwlkgZjotM"
+      ],
+      "references": [
+        "https://www.discogs.com/release/316602-Superchumbo-Featuring-Celeda-Dirtyfilthy",
+        "https://en.wikipedia.org/wiki/Tom_Stephan",
+        "https://ra.co/dj/tomstephan/biography",
+        "https://en.wikipedia.org/wiki/Celeda"
+      ],
+      "verify": [
+        "Valeurs indicatives : BPM et tonalité estimés, non mesurés sur la version exacte",
+        "Pressage consulté : promo britannique ; date et catalogue du pressage commercial à confirmer (Wikipedia indique Twisted America)",
+        "Remix de Chus & Ceballos : vu en vidéo, maxi d'origine non consulté",
+        "Caractère des soirées citées (Matinée, Black Party, White Party) : non qualifié dans la source consultée",
+        "Analyse d'écoute à faire : la construction décrite ici s'appuie sur les crédits et le minutage du disque"
+      ],
+      "continent": "Europe",
+      "era": "era-2",
+      "genre": "euro-tribal",
+      "scene": "euro-tribal",
+      "archive_ref": {
+        "source": "decade-house-bleakman",
+        "note": "Les années 1990 dont ce tribal européen hérite.",
+        "note_en": "The 1990s that this European tribal inherits."
+      },
       "verified": false
     }
   ]

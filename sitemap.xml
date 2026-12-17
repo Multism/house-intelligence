@@ -391,6 +391,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://house-intelligence.pages.dev/stations/italo/"/>
   </url>
   <url>
+    <loc>https://house-intelligence.pages.dev/stations/eurotribal/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://house-intelligence.pages.dev/stations/eurotribal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://house-intelligence.pages.dev/en/stations/eurotribal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://house-intelligence.pages.dev/stations/eurotribal/"/>
+  </url>
+  <url>
+    <loc>https://house-intelligence.pages.dev/en/stations/eurotribal/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://house-intelligence.pages.dev/stations/eurotribal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://house-intelligence.pages.dev/en/stations/eurotribal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://house-intelligence.pages.dev/stations/eurotribal/"/>
+  </url>
+  <url>
     <loc>https://house-intelligence.pages.dev/stations/trance/</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
@@ -3093,5 +3109,85 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://house-intelligence.pages.dev/disques/willi-ninja-hot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://house-intelligence.pages.dev/en/records/willi-ninja-hot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://house-intelligence.pages.dev/disques/willi-ninja-hot/"/>
+  </url>
+  <url>
+    <loc>https://house-intelligence.pages.dev/disques/clamaran-rituel/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://house-intelligence.pages.dev/disques/clamaran-rituel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://house-intelligence.pages.dev/en/records/clamaran-rituel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://house-intelligence.pages.dev/disques/clamaran-rituel/"/>
+  </url>
+  <url>
+    <loc>https://house-intelligence.pages.dev/en/records/clamaran-rituel/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://house-intelligence.pages.dev/disques/clamaran-rituel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://house-intelligence.pages.dev/en/records/clamaran-rituel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://house-intelligence.pages.dev/disques/clamaran-rituel/"/>
+  </url>
+  <url>
+    <loc>https://house-intelligence.pages.dev/disques/tribal-spain-3/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://house-intelligence.pages.dev/disques/tribal-spain-3/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://house-intelligence.pages.dev/en/records/tribal-spain-3/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://house-intelligence.pages.dev/disques/tribal-spain-3/"/>
+  </url>
+  <url>
+    <loc>https://house-intelligence.pages.dev/en/records/tribal-spain-3/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://house-intelligence.pages.dev/disques/tribal-spain-3/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://house-intelligence.pages.dev/en/records/tribal-spain-3/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://house-intelligence.pages.dev/disques/tribal-spain-3/"/>
+  </url>
+  <url>
+    <loc>https://house-intelligence.pages.dev/disques/echoes-from-doruma/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://house-intelligence.pages.dev/disques/echoes-from-doruma/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://house-intelligence.pages.dev/en/records/echoes-from-doruma/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://house-intelligence.pages.dev/disques/echoes-from-doruma/"/>
+  </url>
+  <url>
+    <loc>https://house-intelligence.pages.dev/en/records/echoes-from-doruma/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://house-intelligence.pages.dev/disques/echoes-from-doruma/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://house-intelligence.pages.dev/en/records/echoes-from-doruma/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://house-intelligence.pages.dev/disques/echoes-from-doruma/"/>
+  </url>
+  <url>
+    <loc>https://house-intelligence.pages.dev/disques/mats-tribal-ep-2/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://house-intelligence.pages.dev/disques/mats-tribal-ep-2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://house-intelligence.pages.dev/en/records/mats-tribal-ep-2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://house-intelligence.pages.dev/disques/mats-tribal-ep-2/"/>
+  </url>
+  <url>
+    <loc>https://house-intelligence.pages.dev/en/records/mats-tribal-ep-2/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://house-intelligence.pages.dev/disques/mats-tribal-ep-2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://house-intelligence.pages.dev/en/records/mats-tribal-ep-2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://house-intelligence.pages.dev/disques/mats-tribal-ep-2/"/>
+  </url>
+  <url>
+    <loc>https://house-intelligence.pages.dev/disques/superchumbo-dirtyfilthy/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://house-intelligence.pages.dev/disques/superchumbo-dirtyfilthy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://house-intelligence.pages.dev/en/records/superchumbo-dirtyfilthy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://house-intelligence.pages.dev/disques/superchumbo-dirtyfilthy/"/>
+  </url>
+  <url>
+    <loc>https://house-intelligence.pages.dev/en/records/superchumbo-dirtyfilthy/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://house-intelligence.pages.dev/disques/superchumbo-dirtyfilthy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://house-intelligence.pages.dev/en/records/superchumbo-dirtyfilthy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://house-intelligence.pages.dev/disques/superchumbo-dirtyfilthy/"/>
   </url>
 </urlset>
