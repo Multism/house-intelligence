@@ -837,7 +837,7 @@
       "kind": "reel",
       "reel": "sp-1200-sampled-groove",
       "machine": "sp-1200",
-      "status": "approved",
+      "status": "published",
       "not_before": "2026-12-18",
       "hashtags": [
         "#emu",
@@ -846,7 +846,10 @@
         "#samplingculture"
       ],
       "note": "File hebdomadaire de reels machines (créneau du vendredi), validée par Vovotte le 10/12/2026.",
-      "approved": "2026-12-10"
+      "approved": "2026-12-10",
+      "published_at": "2026-12-18T17:03:02.819Z",
+      "ig_media_id": "18081502391760443",
+      "permalink": "https://www.instagram.com/reel/DhGPmDTh4SB/"
     },
     {
       "n": 37,
