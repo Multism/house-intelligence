@@ -340,9 +340,12 @@
         "#househistory",
         "#champion"
       ],
-      "status": "approved",
+      "status": "published",
       "not_before": "2026-12-23",
-      "approved_note": "lot 2 validé par Vovotte le 27/11/2026"
+      "approved_note": "lot 2 validé par Vovotte le 27/11/2026",
+      "published_at": "2026-12-23T17:02:00.526Z",
+      "ig_media_id": "17955853383375353",
+      "permalink": "https://www.instagram.com/p/DhTHf6IjT4Q/"
     },
     {
       "n": 13,
