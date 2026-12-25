@@ -863,14 +863,17 @@
       "kind": "reel",
       "reel": "tr-707-rim-shot-groove",
       "machine": "tr-707",
-      "status": "approved",
+      "status": "published",
       "not_before": "2026-12-25",
       "hashtags": [
         "#tr707",
         "#roland"
       ],
       "note": "File hebdomadaire de reels machines (créneau du vendredi), validée par Vovotte le 10/12/2026.",
-      "approved": "2026-12-10"
+      "approved": "2026-12-10",
+      "published_at": "2026-12-25T17:02:07.741Z",
+      "ig_media_id": "17936687052167366",
+      "permalink": "https://www.instagram.com/reel/DhYRDrZPgaT/"
     },
     {
       "n": 38,
